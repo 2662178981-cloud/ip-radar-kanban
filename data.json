@@ -1,21 +1,21 @@
 {
   "version": "4.6",
-  "generatedAt": "2026-12-03T16:00:04+08:00",
+  "generatedAt": "2026-12-03T17:55:57+08:00",
   "dateRange": {
     "start": "2026-11-13",
     "end": "2026-11-19"
   },
   "summary": {
-    "total": 39,
-    "ipCount": 39,
-    "newValues": 11,
-    "oldValues": 28,
+    "total": 37,
+    "ipCount": 37,
+    "newValues": 17,
+    "oldValues": 20,
     "reviewNeeded": 0,
     "boards": [
       {
         "code": "xiaohongshu",
         "title": "小红书",
-        "count": 32
+        "count": 25
       },
       {
         "code": "weibo",
@@ -25,16 +25,125 @@
       {
         "code": "douyin",
         "title": "抖音",
-        "count": 13
+        "count": 17
       }
     ],
-    "generatedAt": "2026-12-03T16:00:04+08:00"
+    "generatedAt": "2026-12-03T17:55:57+08:00"
   },
   "ipBoard": {
     "title": "IP 榜单",
     "subtitle": "微博 · 抖音 · 小红书 热度排行（含7日趋势）",
-    "total": 39,
+    "total": 37,
     "items": [
+      {
+        "keyword": "暖暖",
+        "display_keyword": "暖暖",
+        "display_original": "暖暖入驻抖音",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "暖暖",
+            "status": "新value",
+            "category": "游戏电竞",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "游戏电竞",
+        "hot_value": 11534000,
+        "hot_score": 11534000,
+        "norm_score": 70.6198,
+        "hints": [
+          "暖暖联名周边"
+        ],
+        "platform": "douyin,xiaohongshu",
+        "platforms": [
+          "douyin",
+          "xiaohongshu"
+        ],
+        "source_originals": [
+          {
+            "text": "暖暖入驻抖音",
+            "heat": 11534000,
+            "platform": "douyin"
+          },
+          {
+            "text": "暖暖",
+            "heat": 25851,
+            "platform": "xiaohongshu"
+          }
+        ],
+        "daily_trend": [
+          {
+            "date": "2026-11-13",
+            "heat": 0
+          },
+          {
+            "date": "2026-11-14",
+            "heat": 0
+          },
+          {
+            "date": "2026-11-15",
+            "heat": 0
+          },
+          {
+            "date": "2026-11-16",
+            "heat": 25851
+          },
+          {
+            "date": "2026-11-17",
+            "heat": 0
+          },
+          {
+            "date": "2026-11-18",
+            "heat": 0
+          },
+          {
+            "date": "2026-11-19",
+            "heat": 0
+          }
+        ],
+        "ip_rank": 1,
+        "rank": 1,
+        "trend_tag": "火爆"
+      },
+      {
+        "keyword": "Steam",
+        "display_keyword": "Steam",
+        "display_original": "Steam冬促前史低盘点",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "Steam",
+            "status": "新value",
+            "category": "游戏电竞",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "游戏电竞",
+        "hot_value": 9185000,
+        "hot_score": 9185000,
+        "norm_score": 69.63079,
+        "hints": [
+          "Steam联名周边"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
+          {
+            "text": "Steam冬促前史低盘点",
+            "heat": 9185000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 2,
+        "rank": 2,
+        "trend_tag": ""
+      },
       {
         "keyword": "曼联",
         "display_keyword": "曼联",
@@ -62,9 +171,9 @@
           }
         ],
         "ipCategory": "体育",
-        "hot_value": 10677000,
-        "hot_score": 10677000,
-        "norm_score": 70.28449,
+        "hot_value": 9114000,
+        "hot_score": 9114000,
+        "norm_score": 69.59709,
         "hints": [
           "曼联同款",
           "曼联同款穿搭"
@@ -77,7 +186,7 @@
         "source_originals": [
           {
             "text": "纽卡斯尔联2:1击败曼联",
-            "heat": 10677000,
+            "heat": 9114000,
             "platform": "douyin"
           },
           {
@@ -87,14 +196,14 @@
           }
         ],
         "daily_trend": [],
-        "ip_rank": 1,
-        "rank": 1,
-        "trend_tag": "火爆"
+        "ip_rank": 3,
+        "rank": 3,
+        "trend_tag": ""
       },
       {
         "keyword": "火旺",
         "display_keyword": "火旺",
-        "display_original": "火旺一口气官宣16首歌",
+        "display_original": "火旺终极预告释出",
         "matched_value": "",
         "ip_status": "新value",
         "ip_terms": [
@@ -106,9 +215,9 @@
           }
         ],
         "ipCategory": "卡通动漫",
-        "hot_value": 9246000,
-        "hot_score": 9246000,
-        "norm_score": 69.65954,
+        "hot_value": 8612000,
+        "hot_score": 8612000,
+        "norm_score": 69.35104,
         "hints": [
           "火旺手办",
           "火旺联名款"
@@ -119,94 +228,8 @@
         ],
         "source_originals": [
           {
-            "text": "火旺一口气官宣16首歌",
-            "heat": 9246000,
-            "platform": "douyin"
-          }
-        ],
-        "daily_trend": [],
-        "ip_rank": 2,
-        "rank": 2,
-        "trend_tag": ""
-      },
-      {
-        "keyword": "谢娜",
-        "display_keyword": "谢娜",
-        "display_original": "谢娜摄影师发文道歉",
-        "matched_value": "谢娜",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "谢娜",
-            "status": "匹配成功",
-            "category": "未分类",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "未分类",
-        "hot_value": 8896000,
-        "hot_score": 8896000,
-        "norm_score": 69.49195,
-        "hints": [
-          "谢娜同款"
-        ],
-        "platform": "douyin,weibo",
-        "platforms": [
-          "douyin",
-          "weibo"
-        ],
-        "source_originals": [
-          {
-            "text": "谢娜摄影师发文道歉",
-            "heat": 8896000,
-            "platform": "douyin"
-          },
-          {
-            "text": "谢娜全平台删除争议AI图",
-            "heat": 490000,
-            "platform": "weibo"
-          },
-          {
-            "text": "谢娜AI图当事博主回应",
-            "heat": 410000,
-            "platform": "weibo"
-          }
-        ],
-        "daily_trend": [],
-        "ip_rank": 3,
-        "rank": 3,
-        "trend_tag": ""
-      },
-      {
-        "keyword": "王楚钦",
-        "display_keyword": "王楚钦",
-        "display_original": "王楚钦2:1费利克斯勒布伦",
-        "matched_value": "王楚钦",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "王楚钦",
-            "status": "匹配成功",
-            "category": "明星/人物",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "明星/人物",
-        "hot_value": 8806000,
-        "hot_score": 8806000,
-        "norm_score": 69.44779,
-        "hints": [
-          "王楚钦同款",
-          "王楚钦同款穿搭"
-        ],
-        "platform": "douyin",
-        "platforms": [
-          "douyin"
-        ],
-        "source_originals": [
-          {
-            "text": "王楚钦2:1费利克斯勒布伦",
-            "heat": 8806000,
+            "text": "火旺终极预告释出",
+            "heat": 8612000,
             "platform": "douyin"
           }
         ],
@@ -216,99 +239,26 @@
         "trend_tag": ""
       },
       {
-        "keyword": "蔡徐坤",
-        "display_keyword": "蔡徐坤",
-        "display_original": "蔡徐坤演唱会厚嗓含金量",
-        "matched_value": "蔡徐坤",
-        "ip_status": "匹配成功",
+        "keyword": "此刻的生活",
+        "display_keyword": "此刻的生活",
+        "display_original": "此刻的生活今晚开播",
+        "matched_value": "",
+        "ip_status": "新value",
         "ip_terms": [
           {
-            "word": "蔡徐坤",
-            "status": "匹配成功",
-            "category": "明星/人物",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "明星/人物",
-        "hot_value": 8504000,
-        "hot_score": 8504000,
-        "norm_score": 69.29623,
-        "hints": [
-          "蔡徐坤同款",
-          "蔡徐坤同款穿搭"
-        ],
-        "platform": "douyin,xiaohongshu",
-        "platforms": [
-          "douyin",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "蔡徐坤演唱会厚嗓含金量",
-            "heat": 8504000,
-            "platform": "douyin"
-          },
-          {
-            "text": "蔡徐坤",
-            "heat": 249610,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 151146
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 63129
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 35335
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 5,
-        "rank": 5,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "峨眉山",
-        "display_keyword": "峨眉山",
-        "display_original": "峨眉山女弟子拿下峨眉刺大结果",
-        "matched_value": "峨眉山",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "峨眉山",
-            "status": "匹配成功",
+            "word": "此刻的生活",
+            "status": "新value",
             "category": "影视综艺",
             "addedDate": ""
           }
         ],
         "ipCategory": "影视综艺",
-        "hot_value": 7801000,
-        "hot_score": 7801000,
-        "norm_score": 68.9215,
+        "hot_value": 8374000,
+        "hot_score": 8374000,
+        "norm_score": 69.22933,
         "hints": [
-          "峨眉山同款",
-          "峨眉山周边"
+          "此刻的生活同款",
+          "此刻的生活周边"
         ],
         "platform": "douyin",
         "platforms": [
@@ -316,66 +266,204 @@
         ],
         "source_originals": [
           {
-            "text": "峨眉山女弟子拿下峨眉刺大结果",
-            "heat": 7801000,
+            "text": "此刻的生活今晚开播",
+            "heat": 8374000,
             "platform": "douyin"
           }
         ],
         "daily_trend": [],
-        "ip_rank": 6,
-        "rank": 6,
+        "ip_rank": 5,
+        "rank": 5,
         "trend_tag": ""
       },
       {
-        "keyword": "明日方舟",
-        "display_keyword": "明日方舟",
-        "display_original": "明日方舟莫菲丝新神已至",
-        "matched_value": "明日方舟",
-        "ip_status": "匹配成功",
+        "keyword": "白小纯",
+        "display_keyword": "白小纯",
+        "display_original": "白小纯雪地大片太权威了",
+        "matched_value": "",
+        "ip_status": "新value",
         "ip_terms": [
           {
-            "word": "明日方舟",
-            "status": "匹配成功",
-            "category": "游戏电竞",
+            "word": "白小纯",
+            "status": "新value",
+            "category": "明星/人物",
             "addedDate": ""
           }
         ],
-        "ipCategory": "游戏电竞",
-        "hot_value": 7737000,
-        "hot_score": 7737000,
-        "norm_score": 68.88573,
+        "ipCategory": "明星/人物",
+        "hot_value": 8315000,
+        "hot_score": 8315000,
+        "norm_score": 69.19862,
         "hints": [
-          "明日方舟联名周边"
+          "白小纯同款",
+          "白小纯同款穿搭"
         ],
-        "platform": "douyin,xiaohongshu",
+        "platform": "douyin,weibo,xiaohongshu",
         "platforms": [
           "douyin",
+          "weibo",
           "xiaohongshu"
         ],
         "source_originals": [
           {
-            "text": "明日方舟莫菲丝新神已至",
-            "heat": 7737000,
+            "text": "白小纯雪地大片太权威了",
+            "heat": 8315000,
             "platform": "douyin"
           },
           {
-            "text": "明日方舟",
-            "heat": 109676,
+            "text": "纯稚手势舞全员开跳",
+            "heat": 8185000,
+            "platform": "douyin"
+          },
+          {
+            "text": "白小纯",
+            "heat": 1428329,
             "platform": "xiaohongshu"
+          },
+          {
+            "text": "白小纯 为啥要和好",
+            "heat": 670000,
+            "platform": "weibo"
+          },
+          {
+            "text": "纯稚",
+            "heat": 380000,
+            "platform": "weibo"
           }
         ],
         "daily_trend": [
           {
             "date": "2026-11-13",
-            "heat": 30398
+            "heat": 852835
           },
           {
             "date": "2026-11-14",
-            "heat": 24966
+            "heat": 133623
           },
           {
             "date": "2026-11-15",
+            "heat": 221519
+          },
+          {
+            "date": "2026-11-16",
+            "heat": 112852
+          },
+          {
+            "date": "2026-11-17",
+            "heat": 107500
+          },
+          {
+            "date": "2026-11-18",
             "heat": 0
+          },
+          {
+            "date": "2026-11-19",
+            "heat": 0
+          }
+        ],
+        "ip_rank": 6,
+        "rank": 6,
+        "trend_tag": "下降"
+      },
+      {
+        "keyword": "金铲铲",
+        "display_keyword": "金铲铲",
+        "display_original": "金铲铲PC版正式上线",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "金铲铲",
+            "status": "新value",
+            "category": "游戏电竞",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "游戏电竞",
+        "hot_value": 8243000,
+        "hot_score": 8243000,
+        "norm_score": 69.16085,
+        "hints": [
+          "金铲铲联名周边"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
+          {
+            "text": "金铲铲PC版正式上线",
+            "heat": 8243000,
+            "platform": "douyin"
+          },
+          {
+            "text": "金铲铲孙策杯正式开启",
+            "heat": 7758000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 7,
+        "rank": 7,
+        "trend_tag": ""
+      },
+      {
+        "keyword": "青稚",
+        "display_keyword": "青稚",
+        "display_original": "纯稚手势舞全员开跳",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "青稚",
+            "status": "新value",
+            "category": "明星/人物",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "明星/人物",
+        "hot_value": 8185000,
+        "hot_score": 8185000,
+        "norm_score": 69.13019,
+        "hints": [
+          "青稚同款",
+          "青稚同款穿搭"
+        ],
+        "platform": "douyin,weibo,xiaohongshu",
+        "platforms": [
+          "douyin",
+          "weibo",
+          "xiaohongshu"
+        ],
+        "source_originals": [
+          {
+            "text": "纯稚手势舞全员开跳",
+            "heat": 8185000,
+            "platform": "douyin"
+          },
+          {
+            "text": "青稚",
+            "heat": 1224518,
+            "platform": "xiaohongshu"
+          },
+          {
+            "text": "纯稚",
+            "heat": 380000,
+            "platform": "weibo"
+          }
+        ],
+        "daily_trend": [
+          {
+            "date": "2026-11-13",
+            "heat": 798019
+          },
+          {
+            "date": "2026-11-14",
+            "heat": 172364
+          },
+          {
+            "date": "2026-11-15",
+            "heat": 164377
           },
           {
             "date": "2026-11-16",
@@ -383,95 +471,68 @@
           },
           {
             "date": "2026-11-17",
-            "heat": 0
+            "heat": 58652
           },
           {
             "date": "2026-11-18",
-            "heat": 31552
+            "heat": 31106
           },
           {
             "date": "2026-11-19",
-            "heat": 22760
+            "heat": 0
           }
         ],
-        "ip_rank": 7,
-        "rank": 7,
-        "trend_tag": "稳定"
-      },
-      {
-        "keyword": "神厨小福贵",
-        "display_keyword": "神厨小福贵",
-        "display_original": "神厨小福贵庆祝中餐申遗成功",
-        "matched_value": "神厨小福贵",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "神厨小福贵",
-            "status": "匹配成功",
-            "category": "卡通动漫",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "卡通动漫",
-        "hot_value": 7727000,
-        "hot_score": 7727000,
-        "norm_score": 68.88011,
-        "hints": [
-          "神厨小福贵手办",
-          "神厨小福贵联名款"
-        ],
-        "platform": "douyin",
-        "platforms": [
-          "douyin"
-        ],
-        "source_originals": [
-          {
-            "text": "神厨小福贵庆祝中餐申遗成功",
-            "heat": 7727000,
-            "platform": "douyin"
-          }
-        ],
-        "daily_trend": [],
         "ip_rank": 8,
         "rank": 8,
-        "trend_tag": ""
+        "trend_tag": "下降"
       },
       {
-        "keyword": "黄景瑜",
-        "display_keyword": "黄景瑜",
-        "display_original": "长大系列迎来最权威的黄景瑜",
-        "matched_value": "黄景瑜",
-        "ip_status": "匹配成功",
+        "keyword": "小米",
+        "display_keyword": "小米",
+        "display_original": "卢伟冰回应网友催更小米18",
+        "matched_value": "",
+        "ip_status": "新value",
         "ip_terms": [
           {
-            "word": "黄景瑜",
-            "status": "匹配成功",
+            "word": "小米",
+            "status": "新value",
+            "category": "品牌联名",
+            "addedDate": ""
+          },
+          {
+            "word": "卢伟冰",
+            "status": "新value",
             "category": "明星/人物",
             "addedDate": ""
           }
         ],
-        "ipCategory": "明星/人物",
-        "hot_value": 7726000,
-        "hot_score": 7726000,
-        "norm_score": 68.87955,
+        "ipCategory": "品牌联名",
+        "hot_value": 8019000,
+        "hot_score": 8019000,
+        "norm_score": 69.0412,
         "hints": [
-          "黄景瑜同款",
-          "黄景瑜同款穿搭"
+          "小米联名"
         ],
-        "platform": "douyin,xiaohongshu",
+        "platform": "douyin,weibo,xiaohongshu",
         "platforms": [
           "douyin",
+          "weibo",
           "xiaohongshu"
         ],
         "source_originals": [
           {
-            "text": "长大系列迎来最权威的黄景瑜",
-            "heat": 7726000,
+            "text": "卢伟冰回应网友催更小米18",
+            "heat": 8019000,
             "platform": "douyin"
           },
           {
-            "text": "黄景瑜",
-            "heat": 182658,
+            "text": "小米18外观回归小米15",
+            "heat": 380000,
+            "platform": "weibo"
+          },
+          {
+            "text": "小米",
+            "heat": 102549,
             "platform": "xiaohongshu"
           }
         ],
@@ -482,11 +543,11 @@
           },
           {
             "date": "2026-11-14",
-            "heat": 148465
+            "heat": 77277
           },
           {
             "date": "2026-11-15",
-            "heat": 34193
+            "heat": 25272
           },
           {
             "date": "2026-11-16",
@@ -510,181 +571,101 @@
         "trend_tag": "下降"
       },
       {
-        "keyword": "蛋仔",
-        "display_keyword": "蛋仔",
-        "display_original": "蛋仔联动干物妹小埋曝光",
-        "matched_value": "",
-        "ip_status": "新value",
-        "ip_terms": [
-          {
-            "word": "蛋仔",
-            "status": "新value",
-            "category": "游戏电竞",
-            "addedDate": ""
-          },
-          {
-            "word": "干物妹小埋",
-            "status": "匹配成功",
-            "category": "卡通动漫",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "游戏电竞",
-        "hot_value": 7725000,
-        "hot_score": 7725000,
-        "norm_score": 68.87899,
-        "hints": [
-          "蛋仔联名周边"
-        ],
-        "platform": "douyin,xiaohongshu",
-        "platforms": [
-          "douyin",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "蛋仔联动干物妹小埋曝光",
-            "heat": 7725000,
-            "platform": "douyin"
-          },
-          {
-            "text": "蛋仔",
-            "heat": 37127,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 37127
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 10,
-        "rank": 10,
-        "trend_tag": "稳定"
-      },
-      {
-        "keyword": "华为",
-        "display_keyword": "华为",
-        "display_original": "曝华为将推微阔屏新机",
-        "matched_value": "",
-        "ip_status": "新value",
-        "ip_terms": [
-          {
-            "word": "华为",
-            "status": "新value",
-            "category": "品牌联名",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "品牌联名",
-        "hot_value": 7711000,
-        "hot_score": 7711000,
-        "norm_score": 68.87111,
-        "hints": [
-          "华为联名"
-        ],
-        "platform": "douyin,xiaohongshu",
-        "platforms": [
-          "douyin",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "曝华为将推微阔屏新机",
-            "heat": 7711000,
-            "platform": "douyin"
-          },
-          {
-            "text": "华为",
-            "heat": 694463,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 669191
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 25272
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 11,
-        "rank": 11,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "王者荣耀",
-        "display_keyword": "王者荣耀",
-        "display_original": "王者荣耀王维新皮肤翠染春山",
-        "matched_value": "王者荣耀",
+        "keyword": "五月天",
+        "display_keyword": "五月天",
+        "display_original": "五月天大电影官宣定档跨年",
+        "matched_value": "五月天",
         "ip_status": "匹配成功",
         "ip_terms": [
           {
-            "word": "王者荣耀",
+            "word": "五月天",
             "status": "匹配成功",
-            "category": "游戏电竞",
+            "category": "明星/人物",
             "addedDate": ""
-          },
+          }
+        ],
+        "ipCategory": "明星/人物",
+        "hot_value": 7946000,
+        "hot_score": 7946000,
+        "norm_score": 69.00149,
+        "hints": [
+          "五月天同款",
+          "五月天同款穿搭"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
           {
-            "word": "王维",
-            "status": "匹配成功",
+            "text": "五月天大电影官宣定档跨年",
+            "heat": 7946000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 10,
+        "rank": 10,
+        "trend_tag": ""
+      },
+      {
+        "keyword": "库洛",
+        "display_keyword": "库洛",
+        "display_original": "库洛新游不完全燃烧首曝",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "库洛",
+            "status": "新value",
             "category": "游戏电竞",
             "addedDate": ""
           }
         ],
         "ipCategory": "游戏电竞",
-        "hot_value": 7710000,
-        "hot_score": 7710000,
-        "norm_score": 68.87054,
+        "hot_value": 7841000,
+        "hot_score": 7841000,
+        "norm_score": 68.94372,
         "hints": [
-          "王者荣耀联名周边"
+          "库洛联名周边"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
+          {
+            "text": "库洛新游不完全燃烧首曝",
+            "heat": 7841000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 11,
+        "rank": 11,
+        "trend_tag": ""
+      },
+      {
+        "keyword": "喜人奇妙夜",
+        "display_keyword": "喜人奇妙夜",
+        "display_original": "喜人奇妙夜3阵容官宣",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "喜人奇妙夜",
+            "status": "新value",
+            "category": "影视综艺",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "影视综艺",
+        "hot_value": 7821000,
+        "hot_score": 7821000,
+        "norm_score": 68.93262,
+        "hints": [
+          "喜人奇妙夜同款",
+          "喜人奇妙夜周边"
         ],
         "platform": "douyin,xiaohongshu",
         "platforms": [
@@ -693,36 +674,36 @@
         ],
         "source_originals": [
           {
-            "text": "王者荣耀王维新皮肤翠染春山",
-            "heat": 7710000,
+            "text": "喜人奇妙夜3阵容官宣",
+            "heat": 7821000,
             "platform": "douyin"
           },
           {
-            "text": "王者荣耀",
-            "heat": 1055071,
+            "text": "喜人奇妙夜",
+            "heat": 25178,
             "platform": "xiaohongshu"
           }
         ],
         "daily_trend": [
           {
             "date": "2026-11-13",
-            "heat": 138388
+            "heat": 0
           },
           {
             "date": "2026-11-14",
-            "heat": 248423
+            "heat": 25178
           },
           {
             "date": "2026-11-15",
-            "heat": 218427
+            "heat": 0
           },
           {
             "date": "2026-11-16",
-            "heat": 255275
+            "heat": 0
           },
           {
             "date": "2026-11-17",
-            "heat": 194558
+            "heat": 0
           },
           {
             "date": "2026-11-18",
@@ -735,80 +716,127 @@
         ],
         "ip_rank": 12,
         "rank": 12,
-        "trend_tag": "稳定"
+        "trend_tag": "下降"
       },
       {
-        "keyword": "宋亚轩",
-        "display_keyword": "宋亚轩",
-        "display_original": "宋亚轩花式说我爱你",
-        "matched_value": "宋亚轩",
-        "ip_status": "匹配成功",
+        "keyword": "尖叫之夜",
+        "display_keyword": "尖叫之夜",
+        "display_original": "2026尖叫之夜全阵容名单",
+        "matched_value": "",
+        "ip_status": "新value",
         "ip_terms": [
           {
-            "word": "宋亚轩",
-            "status": "匹配成功",
-            "category": "明星/人物",
+            "word": "尖叫之夜",
+            "status": "新value",
+            "category": "影视综艺",
             "addedDate": ""
           }
         ],
-        "ipCategory": "明星/人物",
-        "hot_value": 7703000,
-        "hot_score": 7703000,
-        "norm_score": 68.8666,
+        "ipCategory": "影视综艺",
+        "hot_value": 7746000,
+        "hot_score": 7746000,
+        "norm_score": 68.89078,
         "hints": [
-          "宋亚轩同款",
-          "宋亚轩同款穿搭"
+          "尖叫之夜同款",
+          "尖叫之夜周边"
         ],
-        "platform": "douyin,xiaohongshu",
+        "platform": "douyin,weibo",
         "platforms": [
           "douyin",
-          "xiaohongshu"
+          "weibo"
         ],
         "source_originals": [
           {
-            "text": "宋亚轩花式说我爱你",
-            "heat": 7703000,
+            "text": "2026尖叫之夜全阵容名单",
+            "heat": 7746000,
             "platform": "douyin"
           },
           {
-            "text": "宋亚轩",
-            "heat": 324383,
-            "platform": "xiaohongshu"
+            "text": "爱奇艺尖叫之夜海报彩蛋",
+            "heat": 190000,
+            "platform": "weibo"
           }
         ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 94824
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 174685
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 32898
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 21976
-          }
-        ],
+        "daily_trend": [],
         "ip_rank": 13,
         "rank": 13,
-        "trend_tag": "下降"
+        "trend_tag": ""
+      },
+      {
+        "keyword": "陈铭生",
+        "display_keyword": "陈铭生",
+        "display_original": "陈铭生卧底警察身份暴露",
+        "matched_value": "",
+        "ip_status": "新value",
+        "ip_terms": [
+          {
+            "word": "陈铭生",
+            "status": "新value",
+            "category": "影视综艺",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "影视综艺",
+        "hot_value": 7743000,
+        "hot_score": 7743000,
+        "norm_score": 68.88909,
+        "hints": [
+          "陈铭生同款",
+          "陈铭生周边"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
+          {
+            "text": "陈铭生卧底警察身份暴露",
+            "heat": 7743000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 14,
+        "rank": 14,
+        "trend_tag": ""
+      },
+      {
+        "keyword": "峨眉山",
+        "display_keyword": "峨眉山",
+        "display_original": "峨眉山女弟子拿下峨眉刺大结果",
+        "matched_value": "峨眉山",
+        "ip_status": "匹配成功",
+        "ip_terms": [
+          {
+            "word": "峨眉山",
+            "status": "匹配成功",
+            "category": "影视综艺",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "影视综艺",
+        "hot_value": 7698000,
+        "hot_score": 7698000,
+        "norm_score": 68.86378,
+        "hints": [
+          "峨眉山同款",
+          "峨眉山周边"
+        ],
+        "platform": "douyin",
+        "platforms": [
+          "douyin"
+        ],
+        "source_originals": [
+          {
+            "text": "峨眉山女弟子拿下峨眉刺大结果",
+            "heat": 7698000,
+            "platform": "douyin"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 15,
+        "rank": 15,
+        "trend_tag": ""
       },
       {
         "keyword": "黑神话悟空",
@@ -872,8 +900,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 14,
-        "rank": 14,
+        "ip_rank": 16,
+        "rank": 16,
         "trend_tag": "下降"
       },
       {
@@ -938,8 +966,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 15,
-        "rank": 15,
+        "ip_rank": 17,
+        "rank": 17,
         "trend_tag": "下降"
       },
       {
@@ -1005,8 +1033,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 16,
-        "rank": 16,
+        "ip_rank": 18,
+        "rank": 18,
         "trend_tag": "下降"
       },
       {
@@ -1078,8 +1106,8 @@
             "heat": 100603
           }
         ],
-        "ip_rank": 17,
-        "rank": 17,
+        "ip_rank": 19,
+        "rank": 19,
         "trend_tag": "下降"
       },
       {
@@ -1151,74 +1179,62 @@
             "heat": 100603
           }
         ],
-        "ip_rank": 18,
-        "rank": 18,
+        "ip_rank": 20,
+        "rank": 20,
         "trend_tag": "稳定"
       },
       {
-        "keyword": "白小纯",
-        "display_keyword": "白小纯",
-        "display_original": "白小纯",
+        "keyword": "华为",
+        "display_keyword": "华为",
+        "display_original": "华为",
         "matched_value": "",
         "ip_status": "新value",
         "ip_terms": [
           {
-            "word": "白小纯",
+            "word": "华为",
             "status": "新value",
-            "category": "明星/人物",
+            "category": "品牌联名",
             "addedDate": ""
           }
         ],
-        "ipCategory": "明星/人物",
-        "hot_value": 670000,
-        "hot_score": 670000,
-        "norm_score": 58.26075,
+        "ipCategory": "品牌联名",
+        "hot_value": 669191,
+        "hot_score": 669191,
+        "norm_score": 58.25551,
         "hints": [
-          "白小纯同款",
-          "白小纯同款穿搭"
+          "华为联名"
         ],
-        "platform": "weibo,xiaohongshu",
+        "platform": "xiaohongshu",
         "platforms": [
-          "weibo",
           "xiaohongshu"
         ],
         "source_originals": [
           {
-            "text": "白小纯",
-            "heat": 1428329,
+            "text": "华为",
+            "heat": 694463,
             "platform": "xiaohongshu"
-          },
-          {
-            "text": "白小纯 为啥要和好",
-            "heat": 670000,
-            "platform": "weibo"
-          },
-          {
-            "text": "纯稚",
-            "heat": 380000,
-            "platform": "weibo"
           }
         ],
         "daily_trend": [
           {
             "date": "2026-11-13",
-            "heat": 852835
+            "heat": 669191
           },
           {
             "date": "2026-11-14",
-            "heat": 133623
+            "heat": 0
           },
           {
             "date": "2026-11-15",
-            "heat": 221519
+            "heat": 25272
           },
           {
             "date": "2026-11-16",
-            "heat": 112852
+            "heat": 0
           },
           {
             "date": "2026-11-17",
-            "heat": 107500
+            "heat": 0
           },
           {
             "date": "2026-11-18",
@@ -1229,8 +1245,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 19,
-        "rank": 19,
+        "ip_rank": 21,
+        "rank": 21,
         "trend_tag": "下降"
       },
       {
@@ -1313,8 +1329,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 20,
-        "rank": 20,
+        "ip_rank": 22,
+        "rank": 22,
         "trend_tag": "稳定"
       },
       {
@@ -1391,9 +1407,51 @@
             "heat": 0
           }
         ],
-        "ip_rank": 21,
-        "rank": 21,
+        "ip_rank": 23,
+        "rank": 23,
         "trend_tag": "下降"
+      },
+      {
+        "keyword": "谢娜",
+        "display_keyword": "谢娜",
+        "display_original": "谢娜全平台删除争议AI图",
+        "matched_value": "谢娜",
+        "ip_status": "匹配成功",
+        "ip_terms": [
+          {
+            "word": "谢娜",
+            "status": "匹配成功",
+            "category": "未分类",
+            "addedDate": ""
+          }
+        ],
+        "ipCategory": "未分类",
+        "hot_value": 490000,
+        "hot_score": 490000,
+        "norm_score": 56.90197,
+        "hints": [
+          "谢娜同款"
+        ],
+        "platform": "weibo",
+        "platforms": [
+          "weibo"
+        ],
+        "source_originals": [
+          {
+            "text": "谢娜全平台删除争议AI图",
+            "heat": 490000,
+            "platform": "weibo"
+          },
+          {
+            "text": "谢娜AI图当事博主回应",
+            "heat": 410000,
+            "platform": "weibo"
+          }
+        ],
+        "daily_trend": [],
+        "ip_rank": 24,
+        "rank": 24,
+        "trend_tag": ""
       },
       {
         "keyword": "王力宏",
@@ -1470,8 +1528,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 22,
-        "rank": 22,
+        "ip_rank": 25,
+        "rank": 25,
         "trend_tag": "下降"
       },
       {
@@ -1508,8 +1566,8 @@
           }
         ],
         "daily_trend": [],
-        "ip_rank": 23,
-        "rank": 23,
+        "ip_rank": 26,
+        "rank": 26,
         "trend_tag": ""
       },
       {
@@ -1598,8 +1656,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 24,
-        "rank": 24,
+        "ip_rank": 27,
+        "rank": 27,
         "trend_tag": "下降"
       },
       {
@@ -1671,8 +1729,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 25,
-        "rank": 25,
+        "ip_rank": 28,
+        "rank": 28,
         "trend_tag": "下降"
       },
       {
@@ -1737,153 +1795,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 26,
-        "rank": 26,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "青稚",
-        "display_keyword": "青稚",
-        "display_original": "青稚",
-        "matched_value": "",
-        "ip_status": "新value",
-        "ip_terms": [
-          {
-            "word": "青稚",
-            "status": "新value",
-            "category": "明星/人物",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "明星/人物",
-        "hot_value": 380000,
-        "hot_score": 380000,
-        "norm_score": 55.79785,
-        "hints": [
-          "青稚同款",
-          "青稚同款穿搭"
-        ],
-        "platform": "weibo,xiaohongshu",
-        "platforms": [
-          "weibo",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "青稚",
-            "heat": 1224518,
-            "platform": "xiaohongshu"
-          },
-          {
-            "text": "纯稚",
-            "heat": 380000,
-            "platform": "weibo"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 798019
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 172364
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 164377
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 58652
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 31106
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 27,
-        "rank": 27,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "小米",
-        "display_keyword": "小米",
-        "display_original": "小米18外观回归小米15",
-        "matched_value": "",
-        "ip_status": "新value",
-        "ip_terms": [
-          {
-            "word": "小米",
-            "status": "新value",
-            "category": "品牌联名",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "品牌联名",
-        "hot_value": 380000,
-        "hot_score": 380000,
-        "norm_score": 55.79785,
-        "hints": [
-          "小米联名"
-        ],
-        "platform": "weibo,xiaohongshu",
-        "platforms": [
-          "weibo",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "小米18外观回归小米15",
-            "heat": 380000,
-            "platform": "weibo"
-          },
-          {
-            "text": "小米",
-            "heat": 102549,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 77277
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 25272
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 28,
-        "rank": 28,
+        "ip_rank": 29,
+        "rank": 29,
         "trend_tag": "下降"
       },
       {
@@ -1955,8 +1868,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 29,
-        "rank": 29,
+        "ip_rank": 30,
+        "rank": 30,
         "trend_tag": "爆发"
       },
       {
@@ -2021,8 +1934,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 30,
-        "rank": 30,
+        "ip_rank": 31,
+        "rank": 31,
         "trend_tag": "稳定"
       },
       {
@@ -2087,8 +2000,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 31,
-        "rank": 31,
+        "ip_rank": 32,
+        "rank": 32,
         "trend_tag": "下降"
       },
       {
@@ -2153,8 +2066,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 32,
-        "rank": 32,
+        "ip_rank": 33,
+        "rank": 33,
         "trend_tag": "下降"
       },
       {
@@ -2226,8 +2139,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 33,
-        "rank": 33,
+        "ip_rank": 34,
+        "rank": 34,
         "trend_tag": "下降"
       },
       {
@@ -2293,8 +2206,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 34,
-        "rank": 34,
+        "ip_rank": 35,
+        "rank": 35,
         "trend_tag": "下降"
       },
       {
@@ -2360,8 +2273,8 @@
             "heat": 21976
           }
         ],
-        "ip_rank": 35,
-        "rank": 35,
+        "ip_rank": 36,
+        "rank": 36,
         "trend_tag": "下降"
       },
       {
@@ -2427,214 +2340,8 @@
             "heat": 0
           }
         ],
-        "ip_rank": 36,
-        "rank": 36,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "现在就出发",
-        "display_keyword": "现在就出发",
-        "display_original": "现在就出发",
-        "matched_value": "",
-        "ip_status": "新value",
-        "ip_terms": [
-          {
-            "word": "现在就出发",
-            "status": "新value",
-            "category": "影视综艺",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "影视综艺",
-        "hot_value": 256642,
-        "hot_score": 256642,
-        "norm_score": 54.09329,
-        "hints": [
-          "现在就出发同款",
-          "现在就出发周边"
-        ],
-        "platform": "xiaohongshu",
-        "platforms": [
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "现在就出发",
-            "heat": 1397375,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 51914
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 507240
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 529997
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 116897
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 191327
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
         "ip_rank": 37,
         "rank": 37,
-        "trend_tag": "下降"
-      },
-      {
-        "keyword": "薛之谦",
-        "display_keyword": "薛之谦",
-        "display_original": "薛之谦",
-        "matched_value": "薛之谦",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "薛之谦",
-            "status": "匹配成功",
-            "category": "未分类",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "未分类",
-        "hot_value": 253792,
-        "hot_score": 253792,
-        "norm_score": 54.0448,
-        "hints": [
-          "薛之谦同款"
-        ],
-        "platform": "xiaohongshu",
-        "platforms": [
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "薛之谦",
-            "heat": 300180,
-            "platform": "xiaohongshu"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 300180
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 0
-          }
-        ],
-        "ip_rank": 38,
-        "rank": 38,
-        "trend_tag": "稳定"
-      },
-      {
-        "keyword": "胡先煦",
-        "display_keyword": "胡先煦",
-        "display_original": "胡先煦",
-        "matched_value": "胡先煦",
-        "ip_status": "匹配成功",
-        "ip_terms": [
-          {
-            "word": "胡先煦",
-            "status": "匹配成功",
-            "category": "明星/人物",
-            "addedDate": ""
-          }
-        ],
-        "ipCategory": "明星/人物",
-        "hot_value": 250000,
-        "hot_score": 250000,
-        "norm_score": 53.97942,
-        "hints": [
-          "胡先煦同款",
-          "胡先煦同款穿搭"
-        ],
-        "platform": "weibo,xiaohongshu",
-        "platforms": [
-          "weibo",
-          "xiaohongshu"
-        ],
-        "source_originals": [
-          {
-            "text": "胡先煦",
-            "heat": 419487,
-            "platform": "xiaohongshu"
-          },
-          {
-            "text": "胡先煦王安宇观众不代表",
-            "heat": 250000,
-            "platform": "weibo"
-          }
-        ],
-        "daily_trend": [
-          {
-            "date": "2026-11-13",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-14",
-            "heat": 119091
-          },
-          {
-            "date": "2026-11-15",
-            "heat": 208644
-          },
-          {
-            "date": "2026-11-16",
-            "heat": 32898
-          },
-          {
-            "date": "2026-11-17",
-            "heat": 36878
-          },
-          {
-            "date": "2026-11-18",
-            "heat": 0
-          },
-          {
-            "date": "2026-11-19",
-            "heat": 21976
-          }
-        ],
-        "ip_rank": 39,
-        "rank": 39,
         "trend_tag": "下降"
       }
     ]
@@ -2643,7 +2350,7 @@
     "xiaohongshu": {
       "code": "xiaohongshu",
       "title": "小红书",
-      "count": 32,
+      "count": 25,
       "items": [
         {
           "keyword": "后会友期",
@@ -2813,42 +2520,6 @@
             {
               "date": "2026-11-17",
               "heat": 107500
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 0
-            }
-          ],
-          "trend_tag": "下降"
-        },
-        {
-          "keyword": "现在就出发",
-          "hot": 1397375,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 51914
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 507240
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 529997
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 116897
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 191327
             },
             {
               "date": "2026-11-18",
@@ -3042,42 +2713,6 @@
           "trend_tag": "下降"
         },
         {
-          "keyword": "王者荣耀",
-          "hot": 1055071,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 138388
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 248423
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 218427
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 255275
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 194558
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 0
-            }
-          ],
-          "trend_tag": "稳定"
-        },
-        {
           "keyword": "白敬亭",
           "hot": 709359,
           "platform": "xiaohongshu",
@@ -3258,42 +2893,6 @@
           "trend_tag": "下降"
         },
         {
-          "keyword": "胡先煦",
-          "hot": 419487,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 119091
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 208644
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 32898
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 36878
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 21976
-            }
-          ],
-          "trend_tag": "下降"
-        },
-        {
           "keyword": "创造101",
           "hot": 368452,
           "platform": "xiaohongshu",
@@ -3366,78 +2965,6 @@
           "trend_tag": "下降"
         },
         {
-          "keyword": "宋亚轩",
-          "hot": 324383,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 94824
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 174685
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 32898
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 21976
-            }
-          ],
-          "trend_tag": "下降"
-        },
-        {
-          "keyword": "薛之谦",
-          "hot": 300180,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 300180
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 0
-            }
-          ],
-          "trend_tag": "稳定"
-        },
-        {
           "keyword": "祁煜",
           "hot": 264693,
           "platform": "xiaohongshu",
@@ -3461,42 +2988,6 @@
             {
               "date": "2026-11-17",
               "heat": 0
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 0
-            }
-          ],
-          "trend_tag": "下降"
-        },
-        {
-          "keyword": "蔡徐坤",
-          "hot": 249610,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 151146
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 63129
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 35335
             },
             {
               "date": "2026-11-18",
@@ -3544,78 +3035,6 @@
             }
           ],
           "trend_tag": "爆发"
-        },
-        {
-          "keyword": "黄景瑜",
-          "hot": 182658,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 148465
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 34193
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 0
-            }
-          ],
-          "trend_tag": "下降"
-        },
-        {
-          "keyword": "明日方舟",
-          "hot": 109676,
-          "platform": "xiaohongshu",
-          "daily_trend": [
-            {
-              "date": "2026-11-13",
-              "heat": 30398
-            },
-            {
-              "date": "2026-11-14",
-              "heat": 24966
-            },
-            {
-              "date": "2026-11-15",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-16",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-17",
-              "heat": 0
-            },
-            {
-              "date": "2026-11-18",
-              "heat": 31552
-            },
-            {
-              "date": "2026-11-19",
-              "heat": 22760
-            }
-          ],
-          "trend_tag": "稳定"
         },
         {
           "keyword": "小米",
@@ -3690,8 +3109,8 @@
           "trend_tag": "下降"
         },
         {
-          "keyword": "蛋仔",
-          "hot": 37127,
+          "keyword": "暖暖",
+          "hot": 25851,
           "platform": "xiaohongshu",
           "daily_trend": [
             {
@@ -3708,7 +3127,7 @@
             },
             {
               "date": "2026-11-16",
-              "heat": 37127
+              "heat": 25851
             },
             {
               "date": "2026-11-17",
@@ -3723,7 +3142,43 @@
               "heat": 0
             }
           ],
-          "trend_tag": "稳定"
+          "trend_tag": "火爆"
+        },
+        {
+          "keyword": "喜人奇妙夜",
+          "hot": 25178,
+          "platform": "xiaohongshu",
+          "daily_trend": [
+            {
+              "date": "2026-11-13",
+              "heat": 0
+            },
+            {
+              "date": "2026-11-14",
+              "heat": 25178
+            },
+            {
+              "date": "2026-11-15",
+              "heat": 0
+            },
+            {
+              "date": "2026-11-16",
+              "heat": 0
+            },
+            {
+              "date": "2026-11-17",
+              "heat": 0
+            },
+            {
+              "date": "2026-11-18",
+              "heat": 0
+            },
+            {
+              "date": "2026-11-19",
+              "heat": 0
+            }
+          ],
+          "trend_tag": "下降"
         },
         {
           "keyword": "伊能静",
@@ -3835,13 +3290,13 @@
           "trend_tag": ""
         },
         {
-          "keyword": "谢娜",
+          "keyword": "许飞",
           "hot": 490000,
           "platform": "weibo",
           "trend_tag": ""
         },
         {
-          "keyword": "许飞",
+          "keyword": "谢娜",
           "hot": 490000,
           "platform": "weibo",
           "trend_tag": ""
@@ -3919,8 +3374,8 @@
           "trend_tag": ""
         },
         {
-          "keyword": "胡先煦",
-          "hot": 250000,
+          "keyword": "尖叫之夜",
+          "hot": 190000,
           "platform": "weibo",
           "trend_tag": ""
         },
@@ -3935,83 +3390,107 @@
     "douyin": {
       "code": "douyin",
       "title": "抖音",
-      "count": 13,
+      "count": 17,
       "items": [
         {
+          "keyword": "暖暖",
+          "hot": 11534000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "Steam",
+          "hot": 9185000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
           "keyword": "曼联",
-          "hot": 10677000,
+          "hot": 9114000,
           "platform": "douyin",
           "trend_tag": ""
         },
         {
           "keyword": "火旺",
-          "hot": 9246000,
+          "hot": 8612000,
           "platform": "douyin",
           "trend_tag": ""
         },
         {
-          "keyword": "谢娜",
-          "hot": 8896000,
+          "keyword": "此刻的生活",
+          "hot": 8374000,
           "platform": "douyin",
           "trend_tag": ""
         },
         {
-          "keyword": "王楚钦",
-          "hot": 8806000,
+          "keyword": "白小纯",
+          "hot": 8315000,
           "platform": "douyin",
           "trend_tag": ""
         },
         {
-          "keyword": "蔡徐坤",
-          "hot": 8504000,
+          "keyword": "金铲铲",
+          "hot": 8243000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "白小纯",
+          "hot": 8185000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "青稚",
+          "hot": 8185000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "小米",
+          "hot": 8019000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "五月天",
+          "hot": 7946000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "库洛",
+          "hot": 7841000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "喜人奇妙夜",
+          "hot": 7821000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "金铲铲",
+          "hot": 7758000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "尖叫之夜",
+          "hot": 7746000,
+          "platform": "douyin",
+          "trend_tag": ""
+        },
+        {
+          "keyword": "陈铭生",
+          "hot": 7743000,
           "platform": "douyin",
           "trend_tag": ""
         },
         {
           "keyword": "峨眉山",
-          "hot": 7801000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "明日方舟",
-          "hot": 7737000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "神厨小福贵",
-          "hot": 7727000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "黄景瑜",
-          "hot": 7726000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "蛋仔",
-          "hot": 7725000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "华为",
-          "hot": 7711000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "王者荣耀",
-          "hot": 7710000,
-          "platform": "douyin",
-          "trend_tag": ""
-        },
-        {
-          "keyword": "宋亚轩",
-          "hot": 7703000,
+          "hot": 7698000,
           "platform": "douyin",
           "trend_tag": ""
         }
@@ -4033,11 +3512,11 @@
         "keyword": "韩系",
         "style_word": "韩系",
         "display_keyword": "韩系",
-        "display_original": "韩系知性风穿出清冷温柔",
+        "display_original": "韩系穿搭把黑色穿活了",
         "source_originals": [
           {
-            "text": "韩系知性风穿出清冷温柔",
-            "heat": 7654000,
+            "text": "韩系穿搭把黑色穿活了",
+            "heat": 7687000,
             "platform": "douyin"
           },
           {
@@ -4046,10 +3525,10 @@
             "platform": "xiaohongshu"
           }
         ],
-        "score": 7687320,
-        "heat": 7687320,
-        "hot_value": 7687320,
-        "norm_score": 68.85775,
+        "score": 7720320,
+        "heat": 7720320,
+        "hot_value": 7720320,
+        "norm_score": 68.87635,
         "platforms": [
           "xiaohongshu",
           "douyin"
@@ -4070,14 +3549,14 @@
         "source_originals": [
           {
             "text": "耐穿耐看的冬日穿搭",
-            "heat": 7686000,
+            "heat": 7701000,
             "platform": "douyin"
           }
         ],
-        "score": 7686000,
-        "heat": 7686000,
-        "hot_value": 7686000,
-        "norm_score": 68.857,
+        "score": 7701000,
+        "heat": 7701000,
+        "hot_value": 7701000,
+        "norm_score": 68.86547,
         "platforms": [
           "douyin"
         ],
