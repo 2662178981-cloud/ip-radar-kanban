@@ -1,15 +1,15 @@
 {
-  "totalRelations": 3069,
-  "machineScan": {
-    "totalRows": 3069,
-    "passed": 3068,
-    "errorCount": 1,
-    "warnCount": 19
-  },
-  "newTriplesErrors": 0,
-  "errorRate": 0.03,
-  "newTriplesValidated": 21,
-  "newTriplesPassed": 21,
-  "validatedAt": "2026-11-13",
-  "note": "本轮新增21条0错误；历史遗留1条(Kiss缺少中文)不计入本轮。"
+ "totalRelations": 3128,
+ "machineScan": {
+  "totalRows": 3128,
+  "passed": null,
+  "errorCount": null,
+  "warnCount": null
+ },
+ "newTriplesErrors": 0,
+ "errorRate": null,
+ "newTriplesValidated": 0,
+ "newTriplesPassed": 0,
+ "validatedAt": "2026-12-07",
+ "note": "本周无新增纯盲盒手办系列，0条新增，关系库3128条不变（全表回读确认）；全库未重扫，错误率沿用上轮口径。"
 }
