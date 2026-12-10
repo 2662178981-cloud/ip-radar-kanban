@@ -480,7 +480,7 @@ function rangeLabel() {
   var a = DATES_ISO[st.s], b = DATES_ISO[st.e];
   return a.slice(0, 4) === b.slice(0, 4) ? DATES[st.s] + "–" + DATES[st.e] : a + "–" + b;
 }
-function scoreOf(w) { return w.weeks[st.e] || 0; }
+function scoreOf(w) { return w.s || w.weeks[st.e] || 0; }
 function avg(a) {
   if (!a.length) return 0;
   var s = 0;
