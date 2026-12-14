@@ -7,6 +7,23 @@
   "warn_count": 0
  },
  "findings": [],
- "validatedAt": "2026-12-07",
- "historyRows": 3128
+ "validatedAt": "2026-12-14",
+ "historyRows": 3128,
+ "historyRowsNote": "沿用上周(2026-12-07)全表回读确认的3128条；本周JoySpace认证超时未实时回读",
+ "scope": "本周新增三元组（0条）+ 历史全表去重",
+ "addedCount": 0,
+ "correctionCount": 0,
+ "skippedDuplicateCount": 0,
+ "publication": {
+  "joyspace": {
+   "relationGraph": {
+    "written": false,
+    "reason": "本周无新增"
+   },
+   "validation": {
+    "written": false,
+    "reason": "本周无新增"
+   }
+  }
+ }
 }
