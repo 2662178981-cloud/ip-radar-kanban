@@ -721,7 +721,7 @@ function drawChart() {
   var ranked = rows.slice().sort(function (a, b) { return scoreOf(b) - scoreOf(a); });
   var top = ranked.slice(0, Math.min(st.topN, ranked.length));
   function X(k) { return M.l + cw * (n <= 1 ? 0 : k / (n - 1)); }
-  var yMax = Math.max(100, Math.ceil(top.length ? Math.max.apply(null, top.map(function(w){return Math.max.apply(null,w.weeks.slice(s0,s0+n));})) / 100) * 100);
+  var yMax = Math.max(100, Math.ceil((top.length ? Math.max.apply(null, top.map(function(w){return Math.max.apply(null,w.weeks.slice(s0,s0+n));})) : 0) / 100) * 100);
   function Y(v) { return M.t + ch - ch * Math.min(v, yMax) / yMax; }
 
   var plot = document.createElementNS(NS, "rect");
@@ -1242,6 +1242,10 @@ function bindUi() {
         closeDropdowns(); renderAll();
   // data-fz handler removed
   // st.zone assignment removed
+        syncFilterUi();
+        closeDropdowns(); renderAll();
+      } else if (b.hasAttribute("data-fs")) {
+        st.fs = b.getAttribute("data-fs");
         syncFilterUi();
         closeDropdowns(); renderAll();
       } else if (b.hasAttribute("data-n")) {
