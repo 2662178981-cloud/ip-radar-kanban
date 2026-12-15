@@ -242,6 +242,18 @@ table.sub{width:100%;border-collapse:collapse;font-size:12px;border:1px solid #e
         </div>
       </div>
       <div>
+        <div class="flabel">状态</div>
+        <div class="dd" id="ddStatus">
+          <button class="ddbtn" data-dd="ddStatus"><span class="val" id="statusVal">全部</span><span class="car">⌄</span></button>
+          <div class="ddpanel">
+            <button class="op on" data-fs="all">全部</button>
+            <button class="op" data-fs="burst">爆发</button>
+            <button class="op" data-fs="stable">平稳</button>
+            <button class="op" data-fs="fade">消退</button>
+          </div>
+        </div>
+      </div>
+      <div>
         <div class="flabel">观测周期</div>
         <div class="dd" id="ddPeriod">
           <button class="ddbtn" data-dd="ddPeriod" style="min-width:194px"><span class="val" id="periodVal">选择日期区间</span><span class="car">⌄</span></button>
@@ -267,7 +279,8 @@ table.sub{width:100%;border-collapse:collapse;font-size:12px;border:1px solid #e
         <div class="dd" id="ddTop">
           <button class="ddbtn" data-dd="ddTop" style="min-width:92px"><span class="val" id="topVal">TOP 6</span><span class="car">⌄</span></button>
           <div class="ddpanel" style="min-width:120px">
-            <button class="op on" data-n="6">TOP 6</button>
+            <button class="op" data-n="6">TOP 6</button>
+            <button class="op on" data-n="8">TOP 8</button>
             <button class="op" data-n="10">TOP 10</button>
             <button class="op" data-n="15">TOP 15</button>
           </div>
@@ -330,6 +343,18 @@ table.sub{width:100%;border-collapse:collapse;font-size:12px;border:1px solid #e
             <button class="op on" data-fl="all">全部<em data-cnt-fl2="all"></em></button>
             <button class="op" data-fl="std"><i style="background:#3b82f6"></i>标准词<em data-cnt-fl2="std"></em></button>
             <button class="op" data-fl="non"><i style="background:#ef4444"></i>非标准词<em data-cnt-fl2="non"></em></button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="flabel">状态</div>
+        <div class="dd" id="ddStatus2">
+          <button class="ddbtn" data-dd="ddStatus2"><span class="val" id="statusVal2">全部</span><span class="car">⌄</span></button>
+          <div class="ddpanel">
+            <button class="op on" data-fs="all">全部</button>
+            <button class="op" data-fs="burst">爆发</button>
+            <button class="op" data-fs="stable">平稳</button>
+            <button class="op" data-fs="fade">消退</button>
           </div>
         </div>
       </div>
@@ -455,8 +480,8 @@ var SRC_META = {
 };
 
 var st = {
-  s: 0, e: WK - 1, topN: 6, sort: "score",
-  fc: "all", fl: "all", q: "",
+  s: 0, e: WK - 1, topN: 8, sort: "score",
+  fc: "all", fl: "all", fs: "all", q: "",
   limit: 40, open: null, week: WK - 1,
   watched: {}, touched: {}
 };
@@ -575,6 +600,9 @@ function syncFilterUi() {
   document.getElementById("lexVal2").textContent = lexText;
   markSelected("ddLex", "data-fl", st.fl);
   markSelected("ddLex2", "data-fl", st.fl);
+  var statusLabels = {all:"全部", burst:"爆发", stable:"平稳", fade:"消退"};
+  $("statusVal") && ($("statusVal").textContent = statusLabels[st.fs] || "全部");
+  $("statusVal2") && ($("statusVal2").textContent = statusLabels[st.fs] || "全部");
   var zoneText = "";
   document.getElementById("zoneVal").textContent = zoneText;
   // zone filter removed
@@ -636,7 +664,7 @@ function passesBase(w) {
     if (st.fc !== "__none__" && w.c !== st.fc) return false;
   }
   if (st.fl !== "all" && lexOf(w) !== st.fl) return false;
-  if (false) return false; // zone filter removed
+  if (st.fs !== "all" && w.shape !== st.fs) return false;
   return true;
 }
 
@@ -693,7 +721,8 @@ function drawChart() {
   var ranked = rows.slice().sort(function (a, b) { return scoreOf(b) - scoreOf(a); });
   var top = ranked.slice(0, Math.min(st.topN, ranked.length));
   function X(k) { return M.l + cw * (n <= 1 ? 0 : k / (n - 1)); }
-  function Y(v) { return M.t + ch - ch * Math.min(v, 100) / 100; }
+  var yMax = Math.max(100, Math.ceil(top.length ? Math.max.apply(null, top.map(function(w){return Math.max.apply(null,w.weeks.slice(s0,s0+n));})) / 100) * 100);
+  function Y(v) { return M.t + ch - ch * Math.min(v, yMax) / yMax; }
 
   var plot = document.createElementNS(NS, "rect");
   plot.setAttribute("x", M.l); plot.setAttribute("y", M.t);
@@ -734,23 +763,17 @@ function drawChart() {
     q3.push(quantile(col, 0.75));
     qhi.push(quantile(col, 0.90));
   }
-  var outerTop = "", outerBot = "";
-  for (var ko = 0; ko < n; ko++) outerTop += (ko ? " L" : "M") + X(ko) + "," + Y(qhi[s0 + ko]);
-  for (var kob = n - 1; kob >= 0; kob--) outerBot += " L" + X(kob) + "," + Y(qlo[s0 + kob]);
-  var outer = document.createElementNS(NS, "path");
-  outer.setAttribute("d", outerTop + outerBot + " Z");
-  outer.setAttribute("fill", "#e0e7ff");
-  outer.setAttribute("opacity", "0.34");
-  svg.appendChild(outer);
-
-  var bandTop = "", bandBot = "";
-  for (var k = 0; k < n; k++) bandTop += (k ? " L" : "M") + X(k) + "," + Y(q3[s0 + k]);
-  for (var kb = n - 1; kb >= 0; kb--) bandBot += " L" + X(kb) + "," + Y(q1[s0 + kb]);
-  var band = document.createElementNS(NS, "path");
-  band.setAttribute("d", bandTop + bandBot + " Z");
-  band.setAttribute("fill", "url(#bandGrad)");
-  band.setAttribute("opacity", "0.58");
-  svg.appendChild(band);
+  // 简化：只画中位数参考线，不画分位带
+  var medianPath = "";
+  for (var km = 0; km < n; km++) medianPath += (km ? " L" : "M") + X(km) + "," + Y(q2[s0 + km]);
+  var medLine = document.createElementNS(NS, "path");
+  medLine.setAttribute("d", medianPath);
+  medLine.setAttribute("fill", "none");
+  medLine.setAttribute("stroke", "#cbd5e1");
+  medLine.setAttribute("stroke-width", "1.5");
+  medLine.setAttribute("stroke-dasharray", "4,4");
+  medLine.setAttribute("opacity", "0.6");
+  svg.appendChild(medLine);
 
   EVENTS.forEach(function (ev) {
     var pos = eventX(ev.date);
@@ -772,7 +795,9 @@ function drawChart() {
     svg.appendChild(tx);
   });
 
-  [0, 25, 50, 75, 100].forEach(function (v) {
+  var yTicks = [];
+  for (var yt = 0; yt <= 4; yt++) yTicks.push(Math.round(yMax * yt / 4));
+  yTicks.forEach(function (v) {
     var y = Y(v);
     var ln = document.createElementNS(NS, "line");
     ln.setAttribute("x1", M.l); ln.setAttribute("x2", M.l + cw);
@@ -882,9 +907,7 @@ function drawChart() {
     var src = top.filter(function (w) { return catLabel(w.c) === c; })[0];
     return '<span><i style="background:' + catColor(src.c) + '"></i>' + c + '</span>';
   }).join("")
-    + '<span><i class="sq" style="background:#e0e7ff"></i>筛选集 P10–P90</span>'
-    + '<span><i class="sq" style="background:linear-gradient(90deg,#bfdbfe,#ddd6fe,#fbcfe8)"></i>筛选集 P25–P75</span>'
-    + '<span><i style="background:#6f7f99"></i>中位数</span>'
+    + '<span><i style="background:#cbd5e1;opacity:.6"></i>中位数</span>'
     + '<span><i class="ev" style="background:#f59e0b"></i>事件节点</span>';
 
   document.getElementById("chartDesc").textContent =
@@ -895,10 +918,10 @@ function drawChart() {
   }).map(function (ev) { return ev.name; });
   document.getElementById("chartNote").textContent =
     "热度值 = Σ(平台换算值 × 平台权重)，站内÷1000×0.25 / 社媒÷2000×0.45 / 资讯×100×0.30。"
-    + " 末周 " + DATES[WK - 1] + " 为实际跑数，历史周按形态推演。"
+    + " 末周 " + DATES[WK - 1] + " 为实际跑数，历史周按实际数据。"
     + " 时间节点由事件日历自动匹配" + (inRangeEvents.length ? "：" + inRangeEvents.join("、") : "") + "。";
   document.getElementById("hdSub").textContent =
-    "周度快照 " + DATES[WK - 1] + " · 方案C · 观测周期与筛选口径可追溯";
+    "周度快照 " + DATES[WK - 1] + " · 热度值直算 · 观测周期与筛选口径可追溯";
 }
 
 function renderTable() {
