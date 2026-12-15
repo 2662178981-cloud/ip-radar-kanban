@@ -470,7 +470,7 @@ function catKey(c) { return c || "__none__"; }
 function catMeta(c) { return CAT_MAP[c || ""] || CAT_MAP[""]; }
 function catLabel(c) { return catMeta(c).n; }
 function catColor(c) { return catMeta(c).c; }
-function lexOf(w) { return w.t === "new" ? "non" : "std"; }
+function lexOf(w) { return w.t === "nonstd" ? "non" : "std"; }
 function isStd(w) { return lexOf(w) === "std"; }
 function stationMissing(w) { return !w.ser; }
 function signalTag(w) { return STATUS_META[w.shape] || STATUS_META.stable; }
