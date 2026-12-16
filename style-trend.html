@@ -639,9 +639,9 @@ function syncFilterUi() {
   if (sv1) sv1.textContent = statusLabels[st.fs] || "全部";
   var sv2 = document.getElementById("statusVal2");
   if (sv2) sv2.textContent = statusLabels[st.fs] || "全部";
-  var zoneText = "";
-  document.getElementById("zoneVal").textContent = zoneText;
-  // zone filter removed
+  // zone filter removed: 兼容旧结构，元素不存在时跳过
+  var zv = document.getElementById("zoneVal");
+  if (zv) zv.textContent = "";
   syncRangeUi();
 }
 
