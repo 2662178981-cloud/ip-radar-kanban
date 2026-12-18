@@ -1248,9 +1248,7 @@ function renderDetail(w) {
   html += '<h3>单风格走势 <em>点击任一圆点查看当周下位词</em></h3><svg id="lc"></svg>'
     + '<div class="note">阶段形态按该词自身走势切分；浅紫色区域为当前观测区间。</div>'
     + '<div class="weekpanel" id="weekPanel"></div>';
-  html += '</div>
-      </div>
-      <div>';
+  html += '</div><div>';
 
   if (lexOf(w) === "non") {
     var descText = w.desc || '待人工确认风格归属';
