@@ -1405,7 +1405,7 @@ function bindUi() {
   });
 
   var qt = null;
-  document.getElementById("qbox").addEventListener("input", function () {
+  var qboxEl = document.getElementById("qbox"); if (qboxEl) qboxEl.addEventListener("input", function () {
     var v = this.value.trim();
     clearTimeout(qt);
     qt = setTimeout(function () { st.q = v; st.limit = 40; renderAll(); }, 160);
