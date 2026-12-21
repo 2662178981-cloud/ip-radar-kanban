@@ -222,6 +222,18 @@ table.sub{width:100%;border-collapse:collapse;font-size:12px;border:1px solid #e
 
     <div class="filterbar">
       <div>
+        <div class="flabel">排序</div>
+        <div class="dd" id="ddSortChart">
+          <button class="ddbtn" data-dd="ddSortChart" style="min-width:124px"><span class="val" id="sortChartVal">观测价值优先</span><span class="car">&#9660;</span></button>
+          <div class="ddpanel" style="min-width:154px">
+            <button class="op on" data-sort="obs">观测价值优先</button>
+            <button class="op" data-sort="score">热度值优先</button>
+            <button class="op" data-sort="coef">趋势系数优先</button>
+            <button class="op" data-sort="az">字母排序</button>
+          </div>
+        </div>
+      </div>
+      <div>
         <div class="flabel">风格池</div>
         <div class="dd" id="ddPool">
           <button class="ddbtn" data-dd="ddPool"><span class="val" id="poolVal">全部</span><span class="car">&#9660;</span></button>
@@ -812,7 +824,14 @@ function drawChart() {
   while (svg.firstChild) svg.removeChild(svg.firstChild);
 
   var rows = visibleRows(true);
-  var ranked = rows.slice().sort(function (a, b) { return scoreOf(b) - scoreOf(a); });
+  var sk = st.sort === "obs" ? obsOf : (st.sort === "coef" ? coefOf : scoreOf);
+  var ranked = rows.slice().sort(function (a, b) {
+    var x = sk(a), y = sk(b);
+    if (!isFinite(x)) x = -Infinity;
+    if (!isFinite(y)) y = -Infinity;
+    return y - x || scoreOf(b) - scoreOf(a);
+  });
+  if (st.sort === "az") ranked.sort(function (a, b) { return a.w.localeCompare(b.w); });
   var top = ranked.slice(0, Math.min(st.topN, ranked.length));
   function X(k) { return M.l + cw * (n <= 1 ? 0 : k / (n - 1)); }
   var yMax = Math.max(100, Math.ceil((top.length ? Math.max.apply(null, top.map(function(w){return Math.max.apply(null,w.weeks.slice(s0,s0+n));})) : 0) / 100) * 100);
@@ -1410,14 +1429,24 @@ function bindUi() {
     setRange(nearestIndex(f), nearestIndex(t));
   });
 
-  document.getElementById("ddSort").addEventListener("click", function (e) {
-    var b = e.target.closest("[data-sort]");
-    if (!b) return;
-    st.sort = b.getAttribute("data-sort");
-    document.getElementById("sortVal").textContent = b.textContent.trim();
+  function applySort(label, sortKey) {
+    st.sort = sortKey;
+    var sv = document.getElementById("sortVal");
+    if (sv) sv.textContent = label;
+    var scv = document.getElementById("sortChartVal");
+    if (scv) scv.textContent = label;
     markSelected("ddSort", "data-sort", st.sort);
+    markSelected("ddSortChart", "data-sort", st.sort);
     st.limit = 40;
-    closeDropdowns(); renderTable();
+    closeDropdowns(); refreshRank(); renderTable(); drawChart();
+  }
+  ["ddSort", "ddSortChart"].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-sort]");
+      if (!b) return;
+      applySort(b.textContent.trim(), b.getAttribute("data-sort"));
+    });
   });
 
   var qt = null;
