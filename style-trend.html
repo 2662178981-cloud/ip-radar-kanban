@@ -485,14 +485,23 @@ function isoToDate(s) {
 function isoOf(d) {
   return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
 }
+function isoWeek(d) {
+  var date = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  var dayNum = (date.getDay() + 6) % 7 + 1;
+  date.setDate(date.getDate() - dayNum + 4);
+  var yearStart = new Date(date.getFullYear(), 0, 1);
+  var weekNum = Math.ceil(((date - yearStart) / 86400000 + 1) / 7);
+  return "W" + weekNum;
+}
 
-var DATES_ISO = [], DATES = [];
+var DATES_ISO = [], DATES = [], DATES_WK = [];
 (function () {
   var end = isoToDate(ASOF);
   for (var i = WK - 1; i >= 0; i--) {
     var d = new Date(end.getFullYear(), end.getMonth(), end.getDate() - i * 7);
     DATES_ISO.push(isoOf(d));
     DATES.push(pad2(d.getMonth() + 1) + "/" + pad2(d.getDate()));
+    DATES_WK.push(isoWeek(d));
   }
 })();
 
@@ -553,8 +562,8 @@ function rangeN() { return st.e - st.s + 1; }
 function rangeLabel() {
   var grain = st.grain || 'week';
   var a = DATES_ISO[st.s], b = DATES_ISO[st.e];
-  var da = DATES[st.s], db = DATES[st.e];
-  if (grain === 'week') return "周度：" + da + "–" + db;
+  var da = DATES_WK[st.s], db = DATES_WK[st.e];
+  if (grain === 'week') return "周度：" + DATES_WK[st.s] + "–" + DATES_WK[st.e];
   if (grain === 'month') return "月度：" + a.slice(0,7) + "–" + b.slice(0,7);
   if (grain === 'quarter') return "季度：" + a.slice(0,4) + "Q" + Math.ceil(parseInt(a.slice(5,7))/3) + "–" + b.slice(0,4) + "Q" + Math.ceil(parseInt(b.slice(5,7))/3);
   return da + "–" + db;
@@ -900,7 +909,7 @@ function drawChart() {
     xt.setAttribute("text-anchor", "middle"); xt.setAttribute("font-size", "10");
     xt.setAttribute("fill", xi === n - 1 ? "#6d28d9" : "#9aa6b8");
     xt.setAttribute("font-weight", xi === n - 1 ? "800" : "400");
-    xt.textContent = DATES[s0 + xi];
+    xt.textContent = DATES_WK[s0 + xi];
     svg.appendChild(xt);
   }
 
@@ -963,7 +972,7 @@ function drawChart() {
     var k = Math.round((ev.clientX - r.left - M.l) / cw * Math.max(n - 1, 1));
     if (k < 0 || k > n - 1) { tip.style.display = "none"; return; }
     var idx = s0 + k;
-    var html = '<div class="h">' + DATES[idx] + '</div>';
+    var html = '<div class="h">' + DATES_WK[idx] + '</div>';
     top.slice(0, 6).forEach(function (w) {
       html += '<div class="r"><span><i style="display:inline-block;width:6px;height:6px;border-radius:50%;background:'
         + catColor(w.c) + ';margin-right:5px"></i>' + escapeHtml(w.w) + '</span><b>' + w.weeks[idx].toFixed(0) + '</b></div>';
@@ -997,10 +1006,10 @@ function drawChart() {
   }).map(function (ev) { return ev.name; });
   document.getElementById("chartNote").textContent =
     "热度值 = Σ(平台换算值 × 平台权重)，站内÷100×0.25 / 社媒÷200×0.45 / 资讯×1000×0.30。"
-    + " 末周 " + DATES[WK - 1] + " 为实际跑数，历史周按实际数据。"
+    + " 末周 " + DATES_WK[WK - 1] + " 为实际跑数，历史周按实际数据。"
     + " 时间节点由事件日历自动匹配" + (inRangeEvents.length ? "：" + inRangeEvents.join("、") : "") + "。";
   document.getElementById("hdSub").textContent =
-    "周度快照 " + DATES[WK - 1] + " · 热度值直算 · 观测周期与筛选口径可追溯";
+    "周度快照 " + DATES_WK[WK - 1] + " · 热度值直算 · 观测周期与筛选口径可追溯";
 }
 
 function renderTable() {
@@ -1048,7 +1057,7 @@ function weekSubs(w, wi) {
 
 function weekPanelHtml(w, wi) {
   var subs = weekSubs(w, wi);
-  var html = '<div class="wh"><span>第 ' + (wi + 1) + ' 周 · ' + DATES[wi] + ' 下位原词</span>'
+  var html = '<div class="wh"><span>第 ' + (wi + 1) + ' 周 · ' + DATES_WK[wi] + ' 下位原词</span>'
     + '<em>点击曲线上其他圆点切换周次</em></div>';
   if (!subs.length) return html + '<div class="empty">该周暂无下位词明细</div>';
   html += '<div class="wt"><table class="sub"><thead><tr><th style="width:34px">#</th><th>原始词</th>'
@@ -1156,7 +1165,7 @@ function drawLife(w) {
     xt.setAttribute("fill", xi === st.week ? "#7c3aed" : "#9aa6b8");
     xt.setAttribute("font-weight", xi === st.week ? "800" : "400");
     xt.setAttribute("class", "lcpoint"); xt.setAttribute("data-wk", xi);
-    xt.textContent = DATES[xi]; svg.appendChild(xt);
+    xt.textContent = DATES_WK[xi]; svg.appendChild(xt);
   }
 
   var pts = w.weeks.map(function (v, i) { return [X(i), Y(v)]; });
@@ -1209,7 +1218,7 @@ function styleCardSvg(w) {
     var x = 404 + i * 34;
     var y = 96 - bh;
     var fill = i === st.e ? base : "#e2e8f0";
-    var label = '<text x="' + (x + 10) + '" y="110" text-anchor="middle" font-size="9" fill="#94a3b8">' + DATES[i].slice(5) + '</text>';
+    var label = '<text x="' + (x + 10) + '" y="110" text-anchor="middle" font-size="9" fill="#94a3b8">' + DATES_WK[i] + '</text>';
     var val = v > 0 ? '<text x="' + (x + 10) + '" y="' + (y - 4) + '" text-anchor="middle" font-size="9" fill="' + (i === st.e ? base : "#94a3b8") + '" font-weight="600">' + v.toFixed(0) + '</text>' : '';
     return '<rect x="' + x + '" y="' + y + '" width="20" height="' + bh + '" rx="3" fill="' + fill + '" opacity="' + (i === st.e ? 1 : 0.7) + '"></rect>' + label + val;
   }).join("");
@@ -1237,7 +1246,7 @@ function renderDetail(w) {
     + '<span class="lex ' + lm.c + '">' + lm.n + '</span>'
     + '<span class="pill" style="background:' + tg.bg + ';color:' + tg.c + '">' + tg.n + '</span>'
     + (stationMissing(w) ? '<span class="pill" style="background:#fff7ed;color:#c2410c">站内未覆盖</span>' : "")
-    + '<span class="pill" style="background:#f5f3ff;color:#7c3aed">热度值 ' + scoreOf(w).toFixed(1) + ' · #' + RMS.rank[w.w] + ' · 截至 ' + DATES[st.e] + '</span>'
+    + '<span class="pill" style="background:#f5f3ff;color:#7c3aed">热度值 ' + scoreOf(w).toFixed(1) + ' · #' + RMS.rank[w.w] + ' · 截至 ' + DATES_WK[st.e] + '</span>'
     + '<span class="pill">趋势系数 ' + coefText(coef) + '</span>'
     + '</div><button class="xbtn" id="closeD">收起</button></div>';
 
@@ -1291,7 +1300,7 @@ function renderDetail(w) {
       + Math.round(r[1]) + '%;background:' + m.c + '"></i></div><span class="n">' + Math.round(r[1])
       + '</span><span class="raw">' + r[2] + '</span></div>';
   });
-  html += '<div class="hint">来源构图取最新跑数 ' + DATES[WK - 1] + '；每周在源内重排后计算百分位分，再用 0.20 / 0.40 / 0.25 / 0.15 加权，缺源计 0。</div></div>';
+  html += '<div class="hint">来源构图取最新跑数 ' + DATES_WK[WK - 1] + '；每周在源内重排后计算百分位分，再用 0.20 / 0.40 / 0.25 / 0.15 加权，缺源计 0。</div></div>';
 
   html += '<div class="box"><div class="bt">下游动作</div><div class="acts">'
     + '<button class="btn p" data-act="expert">触达专家</button>'
