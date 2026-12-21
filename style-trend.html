@@ -761,6 +761,8 @@ function wordByName(name) {
 }
 
 function passesBase(w) {
+  // 主观模糊词不参与排行和趋势图，仅当显式选择该分类时才展示
+  if (st.fc === "all" && w.c === "主观模糊表达") return false;
   if (st.fc !== "all") {
     if (st.fc === "__none__" && w.c) return false;
     if (st.fc !== "__none__" && w.c !== st.fc) return false;
@@ -782,7 +784,7 @@ function visibleRows(applyQuery) {
 var RMS = {};
 function refreshRank() {
   var sk = st.sort === "obs" ? obsOf : scoreOf;
-  var arr = D.words.slice().sort(function (a, b) { return sk(b) - sk(a); });
+  var arr = D.words.filter(function (w) { return !(st.fc === "all" && w.c === "主观模糊表达"); }).slice().sort(function (a, b) { return sk(b) - sk(a); });
   var rk = {}, sc = {};
   arr.forEach(function (w, i) { rk[w.w] = i + 1; sc[w.w] = scoreOf(w); });
   RMS = { rank: rk, score: sc };
