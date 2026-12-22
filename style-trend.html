@@ -584,6 +584,44 @@ function rangeLabel() {
 }
 function scoreOf(w) { return w.s || w.weeks[st.e] || 0; }
 function obsOf(w) { return w.obs || 0; }
+function idCoefOf(w) {
+  if (w.t === "nonstd") return 1.0;
+  if (w.c === "主观模糊表达") return 0.0;
+  if (w.shape === "stable") return 0.15;
+  return 0.5;
+}
+function metricLabelOf() {
+  return st.sort === "obs" ? "观测价值" : (st.sort === "coef" ? "趋势系数" : "热度值");
+}
+function weekMetric(w, i) {
+  if (st.sort === "obs") {
+    var hv = w.weeks[i] > 0 ? w.weeks[i] : 1;
+    var lh = w.weeks[WK - 1] > 0 ? w.weeks[WK - 1] : 1;
+    var ic = idCoefOf(w);
+    var base = ic > 0 ? Math.log10(hv) * ic : 0;
+    var lb = ic > 0 ? Math.log10(lh) * ic : 0;
+    return base + ((w.obs || lb) - lb);
+  }
+  if (st.sort === "coef") {
+    if (i > 0 && w.weeks[i - 1] > 0) return w.weeks[i] / w.weeks[i - 1];
+    return 1;
+  }
+  return w.weeks[i];
+}
+function fmtMetric(v) {
+  if (!isFinite(v)) return "—";
+  if (st.sort === "score") return String(Math.round(v));
+  if (Math.abs(v) >= 100) return String(Math.round(v));
+  if (Math.abs(v) >= 10) return (Math.round(v * 10) / 10).toFixed(1);
+  return (Math.round(v * 100) / 100).toFixed(2);
+}
+function fmtAxis(v) {
+  if (!isFinite(v)) return "";
+  if (st.sort === "score") return String(Math.round(v));
+  if (Math.abs(v) >= 100) return String(Math.round(v));
+  if (Math.abs(v) >= 10) return (Math.round(v * 10) / 10).toFixed(1);
+  return (Math.round(v * 100) / 100).toFixed(2);
+}
 function avg(a) {
   if (!a.length) return 0;
   var s = 0;
@@ -836,7 +874,14 @@ function drawChart() {
   if (st.sort === "az") ranked.sort(function (a, b) { return a.w.localeCompare(b.w); });
   var top = ranked.slice(0, Math.min(st.topN, ranked.length));
   function X(k) { return M.l + cw * (n <= 1 ? 0 : k / (n - 1)); }
-  var yMax = Math.max(100, Math.ceil((top.length ? Math.max.apply(null, top.map(function(w){return Math.max.apply(null,w.weeks.slice(s0,s0+n));})) : 0) / 100) * 100);
+  var yMax;
+  if (st.sort === "obs" || st.sort === "coef") {
+    var mvMax = 0;
+    top.forEach(function (w) { for (var mi = 0; mi < n; mi++) { var mvv = weekMetric(w, s0 + mi); if (isFinite(mvv) && mvv > mvMax) mvMax = mvv; } });
+    yMax = Math.max(1, Math.ceil(mvMax * 10) / 10);
+  } else {
+    yMax = Math.max(100, Math.ceil((top.length ? Math.max.apply(null, top.map(function (w) { return Math.max.apply(null, w.weeks.slice(s0, s0 + n)); })) : 0) / 100) * 100);
+  }
   function Y(v) { return M.t + ch - ch * Math.min(v, yMax) / yMax; }
 
   var plot = document.createElementNS(NS, "rect");
@@ -871,7 +916,7 @@ function drawChart() {
 
   var q1 = [], q2 = [], q3 = [], qlo = [], qhi = [];
   for (var wi = 0; wi < WK; wi++) {
-    var col = rows.map(function (w) { return w.weeks[wi]; });
+    var col = rows.map(function (w) { return weekMetric(w, wi); });
     qlo.push(quantile(col, 0.10));
     q1.push(quantile(col, 0.25));
     q2.push(quantile(col, 0.5));
@@ -911,7 +956,7 @@ function drawChart() {
   });
 
   var yTicks = [];
-  for (var yt = 0; yt <= 4; yt++) yTicks.push(Math.round(yMax * yt / 4));
+  for (var yt = 0; yt <= 4; yt++) yTicks.push(yMax * yt / 4);
   yTicks.forEach(function (v) {
     var y = Y(v);
     var ln = document.createElementNS(NS, "line");
@@ -922,7 +967,7 @@ function drawChart() {
     var tx = document.createElementNS(NS, "text");
     tx.setAttribute("x", M.l - 9); tx.setAttribute("y", y + 4);
     tx.setAttribute("text-anchor", "end"); tx.setAttribute("font-size", "10");
-    tx.setAttribute("fill", "#9aa6b8"); tx.textContent = v;
+    tx.setAttribute("fill", "#9aa6b8"); tx.textContent = fmtAxis(v);
     svg.appendChild(tx);
   });
 
@@ -951,7 +996,7 @@ function drawChart() {
   var ends = [];
   top.forEach(function (w) {
     var col = catColor(w.c), d = "", area = "";
-    for (var i = 0; i < n; i++) d += (i ? " L" : "M") + X(i) + "," + Y(w.weeks[s0 + i]);
+    for (var i = 0; i < n; i++) d += (i ? " L" : "M") + X(i) + "," + Y(weekMetric(w, s0 + i));
     area = d + " L" + X(n - 1) + "," + (M.t + ch) + " L" + X(0) + "," + (M.t + ch) + " Z";
     var ap = document.createElementNS(NS, "path");
     ap.setAttribute("d", area); ap.setAttribute("fill", col);
@@ -962,7 +1007,7 @@ function drawChart() {
     p.setAttribute("stroke", col); p.setAttribute("stroke-width", "2.7");
     p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
     svg.appendChild(p);
-    var cy = Y(w.weeks[st.e]);
+    var cy = Y(weekMetric(w, st.e));
     var c = document.createElementNS(NS, "circle");
     c.setAttribute("cx", X(n - 1)); c.setAttribute("cy", cy); c.setAttribute("r", "4");
     c.setAttribute("fill", "#fff"); c.setAttribute("stroke", col); c.setAttribute("stroke-width", "2.3");
@@ -1002,7 +1047,7 @@ function drawChart() {
     var html = '<div class="h">' + DATES_WK[idx] + '</div>';
     top.slice(0, 6).forEach(function (w) {
       html += '<div class="r"><span><i style="display:inline-block;width:6px;height:6px;border-radius:50%;background:'
-        + catColor(w.c) + ';margin-right:5px"></i>' + escapeHtml(w.w) + '</span><b>' + w.weeks[idx].toFixed(0) + '</b></div>';
+        + catColor(w.c) + ';margin-right:5px"></i>' + escapeHtml(w.w) + '</span><b>' + fmtMetric(weekMetric(w, idx)) + '</b></div>';
     });
     html += '<div class="r" style="border-top:1px solid #f1f5f9;padding-top:4px;margin-top:5px;color:#94a3b8">'
       + '<span>全体中位数</span><b>' + q2[idx].toFixed(0) + '</b></div>';
@@ -1026,17 +1071,18 @@ function drawChart() {
     + '<span><i class="ev" style="background:#f59e0b"></i>事件节点</span>';
 
   document.getElementById("chartDesc").textContent =
-    "筛选范围 " + rows.length + " 个风格 · TOP " + Math.min(st.topN, rows.length)
+    metricLabelOf() + " · 筛选范围 " + rows.length + " 个风格 · TOP " + Math.min(st.topN, rows.length)
     + " · " + rangeLabel();
   var inRangeEvents = EVENTS.filter(function (ev) {
     var p = eventX(ev.date); return p >= s0 - 0.25 && p <= st.e + 0.25;
   }).map(function (ev) { return ev.name; });
   document.getElementById("chartNote").textContent =
-    "热度值 = Σ(平台换算值 × 平台权重)，站内×300×0.25 / 社媒÷68×0.45 / 资讯×8333×0.30。"
+    "趋势轴按当前排序口径绘制：" + metricLabelOf() + "（热度值优先=热度值、观测价值优先=观测价值、趋势系数优先=周环比系数）。"
+    + " 热度值 = Σ(平台换算值 × 平台权重)，站内×300×0.25 / 社媒÷68×0.45 / 资讯×8333×0.30。"
     + " 末周 " + DATES_WK[WK - 1] + " 为实际跑数，历史周按实际数据。"
     + " 时间节点由事件日历自动匹配" + (inRangeEvents.length ? "：" + inRangeEvents.join("、") : "") + "。";
   document.getElementById("hdSub").textContent =
-    "周度快照 " + DATES_WK[WK - 1] + " · 热度值直算 · 观测周期与筛选口径可追溯";
+    "周度快照 " + DATES_WK[WK - 1] + " · 趋势轴随排序口径切换 · 观测周期与筛选口径可追溯";
 }
 
 function renderTable() {
