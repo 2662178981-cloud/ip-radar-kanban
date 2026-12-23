@@ -1,25 +1,25 @@
 {
  "version": "4.0",
- "generatedAt": "2026-12-22T20:33:15+08:00",
+ "generatedAt": "2026-12-23T11:57:43+08:00",
  "summary": {
   "total": 30,
   "ipCount": 30,
-  "newValues": 14,
-  "oldValues": 25,
+  "newValues": 7,
+  "oldValues": 26,
   "reviewNeeded": 0,
   "boards": [
    {
     "code": "douyin",
     "title": "douyin",
-    "count": 11
+    "count": 15
    },
    {
     "code": "weibo",
     "title": "weibo",
-    "count": 20
+    "count": 15
    }
   ],
-  "generatedAt": "2026-12-22T20:33:15+08:00"
+  "generatedAt": "2026-12-23T11:57:43+08:00"
  },
  "ipBoard": {
   "title": "IP 榜单",
@@ -27,40 +27,9 @@
   "total": 30,
   "items": [
    {
-    "keyword": "许飞",
-    "display_keyword": "许飞",
-    "display_original": "许飞工作室称遭恶意抹黑将报案（...",
-    "matched_value": "许飞",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "许飞",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 8048000,
-    "hot_score": 8048000,
-    "norm_score": 8.28684,
-    "hints": [
-     "许飞同款穿搭",
-     "许飞同款单品",
-     "许飞代言品牌"
-    ],
-    "platform": "weibo",
-    "platforms": [
-     "weibo",
-     "douyin"
-    ],
-    "ip_rank": 1,
-    "rank": 1
-   },
-   {
     "keyword": "喜羊羊",
     "display_keyword": "喜羊羊",
-    "display_original": "我给喜羊羊与灰太狼做了新春视频...",
+    "display_original": "喜羊羊与灰太狼的年终回信（3条...",
     "matched_value": "喜羊羊",
     "ip_status": "匹配成功",
     "ip_terms": [
@@ -72,9 +41,9 @@
      }
     ],
     "ipCategory": "卡通动漫",
-    "hot_value": 15838000,
-    "hot_score": 15838000,
-    "norm_score": 7.1997,
+    "hot_value": 24963000,
+    "hot_score": 24963000,
+    "norm_score": 7.3973,
     "hints": [
      "喜羊羊手办模型",
      "喜羊羊联名周边",
@@ -84,8 +53,98 @@
     "platforms": [
      "douyin"
     ],
+    "ip_rank": 1,
+    "rank": 1
+   },
+   {
+    "keyword": "新聊斋",
+    "display_keyword": "新聊斋",
+    "display_original": "新聊斋互为软肋也是铠甲（2条热...",
+    "matched_value": "",
+    "ip_status": "新value",
+    "ip_terms": [
+     {
+      "word": "新聊斋",
+      "status": "新value",
+      "category": "影视综艺",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "影视综艺",
+    "hot_value": 15847000,
+    "hot_score": 15847000,
+    "norm_score": 7.1999,
+    "hints": [
+     "新聊斋同款穿搭",
+     "新聊斋周边好物",
+     "新聊斋联名款"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
     "ip_rank": 2,
     "rank": 2
+   },
+   {
+    "keyword": "周雨",
+    "display_keyword": "周雨",
+    "display_original": "周雨两次摔拍出言不逊遭禁赛",
+    "matched_value": "",
+    "ip_status": "新value",
+    "ip_terms": [
+     {
+      "word": "周雨",
+      "status": "新value",
+      "category": "体育",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "体育",
+    "hot_value": 12032000,
+    "hot_score": 12032000,
+    "norm_score": 7.0803,
+    "hints": [
+     "周雨球衣周边",
+     "周雨运动装备",
+     "周雨联名款"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 3,
+    "rank": 3
+   },
+   {
+    "keyword": "拉齐奥",
+    "display_keyword": "拉齐奥",
+    "display_original": "拉齐奥夺得意大利超级杯冠军",
+    "matched_value": "",
+    "ip_status": "新value",
+    "ip_terms": [
+     {
+      "word": "拉齐奥",
+      "status": "新value",
+      "category": "体育",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "体育",
+    "hot_value": 9420000,
+    "hot_score": 9420000,
+    "norm_score": 6.9741,
+    "hints": [
+     "拉齐奥球衣周边",
+     "拉齐奥运动装备",
+     "拉齐奥联名款"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 4,
+    "rank": 4
    },
    {
     "keyword": "杨瀚森",
@@ -102,16 +161,46 @@
      }
     ],
     "ipCategory": "体育",
-    "hot_value": 11733000,
-    "hot_score": 11733000,
-    "norm_score": 7.0694,
+    "hot_value": 9337000,
+    "hot_score": 9337000,
+    "norm_score": 6.9702,
     "hints": [],
     "platform": "douyin",
     "platforms": [
      "douyin"
     ],
-    "ip_rank": 3,
-    "rank": 3
+    "ip_rank": 5,
+    "rank": 5
+   },
+   {
+    "keyword": "VCTCN",
+    "display_keyword": "VCTCN",
+    "display_original": "VCTCN启点赛抽签结果出炉",
+    "matched_value": "",
+    "ip_status": "新value",
+    "ip_terms": [
+     {
+      "word": "VCTCN",
+      "status": "新value",
+      "category": "游戏电竞",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "游戏电竞",
+    "hot_value": 9301000,
+    "hot_score": 9301000,
+    "norm_score": 6.9685,
+    "hints": [
+     "VCTCN联名周边",
+     "VCTCN手办模型",
+     "VCTCN限定皮肤"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 6,
+    "rank": 6
    },
    {
     "keyword": "耐克 杜兰特",
@@ -134,9 +223,9 @@
      }
     ],
     "ipCategory": "品牌联名",
-    "hot_value": 10551000,
-    "hot_score": 10551000,
-    "norm_score": 7.0233,
+    "hot_value": 9176000,
+    "hot_score": 9176000,
+    "norm_score": 6.9627,
     "hints": [
      "耐克 杜兰特新品首发",
      "耐克 杜兰特联名限定",
@@ -146,8 +235,128 @@
     "platforms": [
      "douyin"
     ],
-    "ip_rank": 4,
-    "rank": 4
+    "ip_rank": 7,
+    "rank": 7
+   },
+   {
+    "keyword": "一条小团团",
+    "display_keyword": "一条小团团",
+    "display_original": "一条小团团版葬爱家族",
+    "matched_value": "",
+    "ip_status": "新value",
+    "ip_terms": [
+     {
+      "word": "一条小团团",
+      "status": "新value",
+      "category": "明星/人物",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 8707000,
+    "hot_score": 8707000,
+    "norm_score": 6.9399,
+    "hints": [
+     "一条小团团同款穿搭",
+     "一条小团团同款单品",
+     "一条小团团代言品牌"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 8,
+    "rank": 8
+   },
+   {
+    "keyword": "杨幂",
+    "display_keyword": "杨幂",
+    "display_original": "杨幂大同旅行随手拍",
+    "matched_value": "杨幂",
+    "ip_status": "匹配成功",
+    "ip_terms": [
+     {
+      "word": "杨幂",
+      "status": "匹配成功",
+      "category": "明星/人物",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 8336000,
+    "hot_score": 8336000,
+    "norm_score": 6.921,
+    "hints": [
+     "杨幂同款穿搭",
+     "杨幂同款单品",
+     "杨幂代言品牌"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 9,
+    "rank": 9
+   },
+   {
+    "keyword": "火影",
+    "display_keyword": "火影",
+    "display_original": "晚安神将府队火影阵营赛夺冠",
+    "matched_value": "火影",
+    "ip_status": "匹配成功",
+    "ip_terms": [
+     {
+      "word": "火影",
+      "status": "匹配成功",
+      "category": "卡通动漫",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "卡通动漫",
+    "hot_value": 7793000,
+    "hot_score": 7793000,
+    "norm_score": 6.8917,
+    "hints": [
+     "火影手办模型",
+     "火影联名周边",
+     "火影限定礼盒"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 10,
+    "rank": 10
+   },
+   {
+    "keyword": "许飞",
+    "display_keyword": "许飞",
+    "display_original": "许飞工作室称遭恶意抹黑将报案",
+    "matched_value": "许飞",
+    "ip_status": "匹配成功",
+    "ip_terms": [
+     {
+      "word": "许飞",
+      "status": "匹配成功",
+      "category": "明星/人物",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 7757000,
+    "hot_score": 7757000,
+    "norm_score": 6.8897,
+    "hints": [
+     "许飞同款穿搭",
+     "许飞同款单品",
+     "许飞代言品牌"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 11,
+    "rank": 11
    },
    {
     "keyword": "鸣潮",
@@ -164,9 +373,9 @@
      }
     ],
     "ipCategory": "游戏电竞",
-    "hot_value": 9220000,
-    "hot_score": 9220000,
-    "norm_score": 6.9647,
+    "hot_value": 7737000,
+    "hot_score": 7737000,
+    "norm_score": 6.8886,
     "hints": [
      "鸣潮联名周边",
      "鸣潮手办模型",
@@ -176,337 +385,49 @@
     "platforms": [
      "douyin"
     ],
-    "ip_rank": 5,
-    "rank": 5
-   },
-   {
-    "keyword": "湖人 步行者",
-    "display_keyword": "湖人 步行者",
-    "display_original": "湖人险胜步行者",
-    "matched_value": "",
-    "ip_status": "新value",
-    "ip_terms": [
-     {
-      "word": "湖人",
-      "status": "新value",
-      "category": "体育",
-      "addedDate": ""
-     },
-     {
-      "word": "步行者",
-      "status": "新value",
-      "category": "体育",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "体育",
-    "hot_value": 9124000,
-    "hot_score": 9124000,
-    "norm_score": 6.9602,
-    "hints": [
-     "湖人 步行者球衣周边",
-     "湖人 步行者运动装备",
-     "湖人 步行者联名款"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 6,
-    "rank": 6
-   },
-   {
-    "keyword": "黄蜂 76人",
-    "display_keyword": "黄蜂 76人",
-    "display_original": "黄蜂107:96战胜76人",
-    "matched_value": "",
-    "ip_status": "新value",
-    "ip_terms": [
-     {
-      "word": "黄蜂",
-      "status": "新value",
-      "category": "体育",
-      "addedDate": ""
-     },
-     {
-      "word": "76人",
-      "status": "新value",
-      "category": "体育",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "体育",
-    "hot_value": 9055000,
-    "hot_score": 9055000,
-    "norm_score": 6.9569,
-    "hints": [
-     "黄蜂 76人球衣周边",
-     "黄蜂 76人运动装备",
-     "黄蜂 76人联名款"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 7,
-    "rank": 7
-   },
-   {
-    "keyword": "李健",
-    "display_keyword": "李健",
-    "display_original": "再别康桥作曲者不收李健版权费",
-    "matched_value": "李健",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "李健",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 8282000,
-    "hot_score": 8282000,
-    "norm_score": 6.9181,
-    "hints": [
-     "李健同款穿搭",
-     "李健同款单品",
-     "李健代言品牌"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 8,
-    "rank": 8
-   },
-   {
-    "keyword": "王者",
-    "display_keyword": "王者",
-    "display_original": "王者S46新赛季12月29日上...",
-    "matched_value": "",
-    "ip_status": "新value",
-    "ip_terms": [
-     {
-      "word": "王者",
-      "status": "新value",
-      "category": "游戏电竞",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "游戏电竞",
-    "hot_value": 7810000,
-    "hot_score": 7810000,
-    "norm_score": 6.8927,
-    "hints": [
-     "王者联名周边",
-     "王者手办模型",
-     "王者限定皮肤"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 9,
-    "rank": 9
-   },
-   {
-    "keyword": "火影 自来也",
-    "display_keyword": "火影 自来也",
-    "display_original": "火影妖怪自来也全技能爆料",
-    "matched_value": "火影 自来也",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "火影",
-      "status": "匹配成功",
-      "category": "卡通动漫",
-      "addedDate": ""
-     },
-     {
-      "word": "自来也",
-      "status": "匹配成功",
-      "category": "卡通动漫",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "卡通动漫",
-    "hot_value": 7727000,
-    "hot_score": 7727000,
-    "norm_score": 6.888,
-    "hints": [
-     "火影 自来也手办模型",
-     "火影 自来也联名周边",
-     "火影 自来也限定礼盒"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 10,
-    "rank": 10
-   },
-   {
-    "keyword": "今天好好吃",
-    "display_keyword": "今天好好吃",
-    "display_original": "今天好好吃定档",
-    "matched_value": "",
-    "ip_status": "新value",
-    "ip_terms": [
-     {
-      "word": "今天好好吃",
-      "status": "新value",
-      "category": "影视综艺",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "影视综艺",
-    "hot_value": 7727000,
-    "hot_score": 7727000,
-    "norm_score": 6.888,
-    "hints": [
-     "今天好好吃同款穿搭",
-     "今天好好吃周边好物",
-     "今天好好吃联名款"
-    ],
-    "platform": "douyin",
-    "platforms": [
-     "douyin"
-    ],
-    "ip_rank": 11,
-    "rank": 11
-   },
-   {
-    "keyword": "沈腾 贾玲",
-    "display_keyword": "沈腾 贾玲",
-    "display_original": "沈腾抱了贾玲一下（2条热搜）",
-    "matched_value": "沈腾 贾玲",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "沈腾",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     },
-     {
-      "word": "贾玲",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 1560000,
-    "hot_score": 1560000,
-    "norm_score": 6.1931,
-    "hints": [
-     "沈腾 贾玲同款穿搭",
-     "沈腾 贾玲同款单品",
-     "沈腾 贾玲代言品牌"
-    ],
-    "platform": "weibo",
-    "platforms": [
-     "weibo"
-    ],
     "ip_rank": 12,
     "rank": 12
    },
    {
-    "keyword": "情深深雨濛濛",
-    "display_keyword": "情深深雨濛濛",
-    "display_original": "情深深雨濛濛本世纪最伟大的改编",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "王阳 孙千",
+    "display_keyword": "王阳 孙千",
+    "display_original": "心诉王阳孙千师徒和好",
+    "matched_value": "王阳 孙千",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "情深深雨濛濛",
-      "status": "新value",
-      "category": "影视综艺",
+      "word": "王阳",
+      "status": "匹配成功",
+      "category": "明星/人物",
+      "addedDate": ""
+     },
+     {
+      "word": "孙千",
+      "status": "匹配成功",
+      "category": "明星/人物",
       "addedDate": ""
      }
     ],
-    "ipCategory": "影视综艺",
-    "hot_value": 1020000,
-    "hot_score": 1020000,
-    "norm_score": 6.0086,
+    "ipCategory": "明星/人物",
+    "hot_value": 7725000,
+    "hot_score": 7725000,
+    "norm_score": 6.8879,
     "hints": [
-     "情深深雨濛濛同款穿搭",
-     "情深深雨濛濛周边好物",
-     "情深深雨濛濛联名款"
+     "王阳 孙千同款穿搭",
+     "王阳 孙千同款单品",
+     "王阳 孙千代言品牌"
     ],
-    "platform": "weibo",
+    "platform": "douyin",
     "platforms": [
-     "weibo"
+     "douyin"
     ],
     "ip_rank": 13,
     "rank": 13
    },
    {
-    "keyword": "易烊千玺",
-    "display_keyword": "易烊千玺",
-    "display_original": "易烊千玺紧急撤回一句喝酒（2条...",
-    "matched_value": "易烊千玺",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "易烊千玺",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 470000,
-    "hot_score": 470000,
-    "norm_score": 5.6721,
-    "hints": [
-     "易烊千玺同款穿搭",
-     "易烊千玺同款单品",
-     "易烊千玺代言品牌"
-    ],
-    "platform": "weibo",
-    "platforms": [
-     "weibo"
-    ],
-    "ip_rank": 14,
-    "rank": 14
-   },
-   {
-    "keyword": "纯稚",
-    "display_keyword": "纯稚",
-    "display_original": "纯稚真心话",
-    "matched_value": "",
-    "ip_status": "新value",
-    "ip_terms": [
-     {
-      "word": "纯稚",
-      "status": "新value",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 260000,
-    "hot_score": 260000,
-    "norm_score": 5.415,
-    "hints": [
-     "纯稚同款穿搭",
-     "纯稚同款单品",
-     "纯稚代言品牌"
-    ],
-    "platform": "weibo",
-    "platforms": [
-     "weibo"
-    ],
-    "ip_rank": 15,
-    "rank": 15
-   },
-   {
-    "keyword": "青稚 纯稚",
-    "display_keyword": "青稚 纯稚",
-    "display_original": "青稚说纯纯稚稚请和好",
+    "keyword": "青稚",
+    "display_keyword": "青稚",
+    "display_original": "冬至和青稚一起摇起来",
     "matched_value": "",
     "ip_status": "新value",
     "ip_terms": [
@@ -515,22 +436,76 @@
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": "2026/11/20"
-     },
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 7723000,
+    "hot_score": 7723000,
+    "norm_score": 6.8878,
+    "hints": [
+     "青稚同款穿搭",
+     "青稚同款单品",
+     "青稚代言品牌"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 14,
+    "rank": 14
+   },
+   {
+    "keyword": "左奇函",
+    "display_keyword": "左奇函",
+    "display_original": "左奇函带突突cha功夫小狗",
+    "matched_value": "左奇函",
+    "ip_status": "匹配成功",
+    "ip_terms": [
      {
-      "word": "纯稚",
-      "status": "新value",
+      "word": "左奇函",
+      "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 260000,
-    "hot_score": 260000,
-    "norm_score": 5.415,
+    "hot_value": 7722000,
+    "hot_score": 7722000,
+    "norm_score": 6.8877,
     "hints": [
-     "青稚 纯稚同款穿搭",
-     "青稚 纯稚同款单品",
-     "青稚 纯稚代言品牌"
+     "左奇函同款穿搭",
+     "左奇函同款单品",
+     "左奇函代言品牌"
+    ],
+    "platform": "douyin",
+    "platforms": [
+     "douyin"
+    ],
+    "ip_rank": 15,
+    "rank": 15
+   },
+   {
+    "keyword": "肖战",
+    "display_keyword": "肖战",
+    "display_original": "肖战经纪人张晶与老公逛街（2条...",
+    "matched_value": "肖战",
+    "ip_status": "匹配成功",
+    "ip_terms": [
+     {
+      "word": "肖战",
+      "status": "匹配成功",
+      "category": "明星/人物",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 210000,
+    "hot_score": 210000,
+    "norm_score": 5.3222,
+    "hints": [
+     "肖战同款穿搭",
+     "肖战同款单品",
+     "肖战代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -540,39 +515,9 @@
     "rank": 16
    },
    {
-    "keyword": "胡先煦",
-    "display_keyword": "胡先煦",
-    "display_original": "胡先煦唯一官宣过的女友刁卓",
-    "matched_value": "胡先煦",
-    "ip_status": "匹配成功",
-    "ip_terms": [
-     {
-      "word": "胡先煦",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     }
-    ],
-    "ipCategory": "明星/人物",
-    "hot_value": 240000,
-    "hot_score": 240000,
-    "norm_score": 5.3802,
-    "hints": [
-     "胡先煦同款穿搭",
-     "胡先煦同款单品",
-     "胡先煦代言品牌"
-    ],
-    "platform": "weibo",
-    "platforms": [
-     "weibo"
-    ],
-    "ip_rank": 17,
-    "rank": 17
-   },
-   {
     "keyword": "谢娜",
     "display_keyword": "谢娜",
-    "display_original": "粉丝破亿只有四人谢娜第一",
+    "display_original": "谢娜缺席芒果跨年主持",
     "matched_value": "谢娜",
     "ip_status": "匹配成功",
     "ip_terms": [
@@ -584,9 +529,9 @@
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 240000,
-    "hot_score": 240000,
-    "norm_score": 5.3802,
+    "hot_value": 120000,
+    "hot_score": 120000,
+    "norm_score": 5.0792,
     "hints": [
      "谢娜同款穿搭",
      "谢娜同款单品",
@@ -596,37 +541,61 @@
     "platforms": [
      "weibo"
     ],
+    "ip_rank": 17,
+    "rank": 17
+   },
+   {
+    "keyword": "王楚然",
+    "display_keyword": "王楚然",
+    "display_original": "王楚然 出圈",
+    "matched_value": "王楚然",
+    "ip_status": "匹配成功",
+    "ip_terms": [
+     {
+      "word": "王楚然",
+      "status": "匹配成功",
+      "category": "明星/人物",
+      "addedDate": ""
+     }
+    ],
+    "ipCategory": "明星/人物",
+    "hot_value": 110000,
+    "hot_score": 110000,
+    "norm_score": 5.0414,
+    "hints": [
+     "王楚然同款穿搭",
+     "王楚然同款单品",
+     "王楚然代言品牌"
+    ],
+    "platform": "weibo",
+    "platforms": [
+     "weibo"
+    ],
     "ip_rank": 18,
     "rank": 18
    },
    {
-    "keyword": "青稚 白小纯",
-    "display_keyword": "青稚 白小纯",
-    "display_original": "青稚得知要和白小纯上节目的第一...",
+    "keyword": "李乃文",
+    "display_keyword": "李乃文",
+    "display_original": "李乃文在暗示谁",
     "matched_value": "",
     "ip_status": "新value",
     "ip_terms": [
      {
-      "word": "青稚",
-      "status": "匹配成功",
+      "word": "李乃文",
+      "status": "新value",
       "category": "明星/人物",
-      "addedDate": "2026/11/20"
-     },
-     {
-      "word": "白小纯",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": "2026/11/20"
+      "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 230000,
-    "hot_score": 230000,
-    "norm_score": 5.3617,
+    "hot_value": 100000,
+    "hot_score": 100000,
+    "norm_score": 5.0,
     "hints": [
-     "青稚 白小纯同款穿搭",
-     "青稚 白小纯同款单品",
-     "青稚 白小纯代言品牌"
+     "李乃文同款穿搭",
+     "李乃文同款单品",
+     "李乃文代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -636,27 +605,33 @@
     "rank": 19
    },
    {
-    "keyword": "张雪峰",
-    "display_keyword": "张雪峰",
-    "display_original": "张雪峰妈妈送别儿子说来生还做母...",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "李乃文 成毅",
+    "display_keyword": "李乃文 成毅",
+    "display_original": "李乃文成毅走戏两个人吵美了",
+    "matched_value": "李乃文 成毅",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "张雪峰",
+      "word": "李乃文",
       "status": "新value",
+      "category": "明星/人物",
+      "addedDate": ""
+     },
+     {
+      "word": "成毅",
+      "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 200000,
-    "hot_score": 200000,
-    "norm_score": 5.301,
+    "hot_value": 80000,
+    "hot_score": 80000,
+    "norm_score": 4.9031,
     "hints": [
-     "张雪峰同款穿搭",
-     "张雪峰同款单品",
-     "张雪峰代言品牌"
+     "李乃文 成毅同款穿搭",
+     "李乃文 成毅同款单品",
+     "李乃文 成毅代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -666,27 +641,27 @@
     "rank": 20
    },
    {
-    "keyword": "咸鱼飞升",
-    "display_keyword": "咸鱼飞升",
-    "display_original": "咸鱼飞升",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "谢楠",
+    "display_keyword": "谢楠",
+    "display_original": "谢楠怎么了",
+    "matched_value": "谢楠",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "咸鱼飞升",
-      "status": "新value",
-      "category": "文化",
+      "word": "谢楠",
+      "status": "匹配成功",
+      "category": "明星/人物",
       "addedDate": ""
      }
     ],
-    "ipCategory": "文化",
-    "hot_value": 190000,
-    "hot_score": 190000,
-    "norm_score": 5.2788,
+    "ipCategory": "明星/人物",
+    "hot_value": 80000,
+    "hot_score": 80000,
+    "norm_score": 4.9031,
     "hints": [
-     "咸鱼飞升文创周边",
-     "咸鱼飞升联名限定",
-     "咸鱼飞升打卡好物"
+     "谢楠同款穿搭",
+     "谢楠同款单品",
+     "谢楠代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -696,27 +671,27 @@
     "rank": 21
    },
    {
-    "keyword": "白小纯",
-    "display_keyword": "白小纯",
-    "display_original": "白小纯一定要是体坛吗",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "赵丽颖",
+    "display_keyword": "赵丽颖",
+    "display_original": "赵丽颖两个月创造两个最年轻记录",
+    "matched_value": "赵丽颖",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "白小纯",
+      "word": "赵丽颖",
       "status": "匹配成功",
       "category": "明星/人物",
-      "addedDate": "2026/11/20"
+      "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 180000,
-    "hot_score": 180000,
-    "norm_score": 5.2553,
+    "hot_value": 60000,
+    "hot_score": 60000,
+    "norm_score": 4.7782,
     "hints": [
-     "白小纯同款穿搭",
-     "白小纯同款单品",
-     "白小纯代言品牌"
+     "赵丽颖同款穿搭",
+     "赵丽颖同款单品",
+     "赵丽颖代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -726,39 +701,27 @@
     "rank": 22
    },
    {
-    "keyword": "田曦薇 孙千 王楚然",
-    "display_keyword": "田曦薇 孙千 王楚然",
-    "display_original": "外网夸赞田曦薇孙千王楚然颜值",
-    "matched_value": "田曦薇 孙千 王楚然",
+    "keyword": "李嘉欣",
+    "display_keyword": "李嘉欣",
+    "display_original": "李嘉欣许晋亨日本二世谷度假",
+    "matched_value": "李嘉欣",
     "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "田曦薇",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     },
-     {
-      "word": "孙千",
-      "status": "匹配成功",
-      "category": "明星/人物",
-      "addedDate": ""
-     },
-     {
-      "word": "王楚然",
+      "word": "李嘉欣",
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 180000,
-    "hot_score": 180000,
-    "norm_score": 5.2553,
+    "hot_value": 60000,
+    "hot_score": 60000,
+    "norm_score": 4.7782,
     "hints": [
-     "田曦薇 孙千 王楚然同款穿搭",
-     "田曦薇 孙千 王楚然同款单品",
-     "田曦薇 孙千 王楚然代言品牌"
+     "李嘉欣同款穿搭",
+     "李嘉欣同款单品",
+     "李嘉欣代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -768,27 +731,27 @@
     "rank": 23
    },
    {
-    "keyword": "李现",
-    "display_keyword": "李现",
-    "display_original": "李现还回内娱吗",
-    "matched_value": "李现",
+    "keyword": "单依纯",
+    "display_keyword": "单依纯",
+    "display_original": "单依纯工作室切错单依纯账号",
+    "matched_value": "单依纯",
     "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "李现",
+      "word": "单依纯",
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 180000,
-    "hot_score": 180000,
-    "norm_score": 5.2553,
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "李现同款穿搭",
-     "李现同款单品",
-     "李现代言品牌"
+     "单依纯同款穿搭",
+     "单依纯同款单品",
+     "单依纯代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -798,27 +761,27 @@
     "rank": 24
    },
    {
-    "keyword": "宋威龙",
-    "display_keyword": "宋威龙",
-    "display_original": "宋威龙老实人飞吻起来没轻没重的",
-    "matched_value": "宋威龙",
+    "keyword": "卢昱晓",
+    "display_keyword": "卢昱晓",
+    "display_original": "卢昱晓现在才43公斤",
+    "matched_value": "卢昱晓",
     "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "宋威龙",
+      "word": "卢昱晓",
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 170000,
-    "hot_score": 170000,
-    "norm_score": 5.2305,
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "宋威龙同款穿搭",
-     "宋威龙同款单品",
-     "宋威龙代言品牌"
+     "卢昱晓同款穿搭",
+     "卢昱晓同款单品",
+     "卢昱晓代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -828,27 +791,27 @@
     "rank": 25
    },
    {
-    "keyword": "刘宇宁",
-    "display_keyword": "刘宇宁",
-    "display_original": "刘宇宁这双鞋太挑人了",
-    "matched_value": "刘宇宁",
+    "keyword": "张凌赫",
+    "display_keyword": "张凌赫",
+    "display_original": "张凌赫外网断层",
+    "matched_value": "张凌赫",
     "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "刘宇宁",
+      "word": "张凌赫",
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 170000,
-    "hot_score": 170000,
-    "norm_score": 5.2305,
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "刘宇宁同款穿搭",
-     "刘宇宁同款单品",
-     "刘宇宁代言品牌"
+     "张凌赫同款穿搭",
+     "张凌赫同款单品",
+     "张凌赫代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -858,27 +821,27 @@
     "rank": 26
    },
    {
-    "keyword": "喜人",
-    "display_keyword": "喜人",
-    "display_original": "喜人B团被曝团灭",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "王鸥",
+    "display_keyword": "王鸥",
+    "display_original": "王鸥变样了",
+    "matched_value": "王鸥",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "喜人",
-      "status": "新value",
-      "category": "影视综艺",
+      "word": "王鸥",
+      "status": "匹配成功",
+      "category": "明星/人物",
       "addedDate": ""
      }
     ],
-    "ipCategory": "影视综艺",
-    "hot_value": 160000,
-    "hot_score": 160000,
-    "norm_score": 5.2041,
+    "ipCategory": "明星/人物",
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "喜人同款穿搭",
-     "喜人周边好物",
-     "喜人联名款"
+     "王鸥同款穿搭",
+     "王鸥同款单品",
+     "王鸥代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -888,27 +851,27 @@
     "rank": 27
    },
    {
-    "keyword": "曾辉",
-    "display_keyword": "曾辉",
-    "display_original": "曾辉领衔主演",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "严浩翔",
+    "display_keyword": "严浩翔",
+    "display_original": "严浩翔从自己的大屏下出现",
+    "matched_value": "严浩翔",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "曾辉",
-      "status": "新value",
+      "word": "严浩翔",
+      "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 150000,
-    "hot_score": 150000,
-    "norm_score": 5.1761,
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "曾辉同款穿搭",
-     "曾辉同款单品",
-     "曾辉代言品牌"
+     "严浩翔同款穿搭",
+     "严浩翔同款单品",
+     "严浩翔代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -918,27 +881,27 @@
     "rank": 28
    },
    {
-    "keyword": "大鹏",
-    "display_keyword": "大鹏",
-    "display_original": "大鹏在电影之外的新创造",
-    "matched_value": "大鹏",
+    "keyword": "孙千",
+    "display_keyword": "孙千",
+    "display_original": "孙千绝对是没少看卖包的直播",
+    "matched_value": "孙千",
     "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "大鹏",
+      "word": "孙千",
       "status": "匹配成功",
       "category": "明星/人物",
       "addedDate": ""
      }
     ],
     "ipCategory": "明星/人物",
-    "hot_value": 140000,
-    "hot_score": 140000,
-    "norm_score": 5.1461,
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "大鹏同款穿搭",
-     "大鹏同款单品",
-     "大鹏代言品牌"
+     "孙千同款穿搭",
+     "孙千同款单品",
+     "孙千代言品牌"
     ],
     "platform": "weibo",
     "platforms": [
@@ -948,27 +911,27 @@
     "rank": 29
    },
    {
-    "keyword": "李宛妲",
-    "display_keyword": "李宛妲",
-    "display_original": "李宛妲爸爸1997年获菲律宾政...",
-    "matched_value": "",
-    "ip_status": "新value",
+    "keyword": "PEL",
+    "display_keyword": "PEL",
+    "display_original": "PEL 青训",
+    "matched_value": "PEL",
+    "ip_status": "匹配成功",
     "ip_terms": [
      {
-      "word": "李宛妲",
-      "status": "新value",
-      "category": "明星/人物",
+      "word": "PEL",
+      "status": "匹配成功",
+      "category": "体育",
       "addedDate": ""
      }
     ],
-    "ipCategory": "明星/人物",
-    "hot_value": 140000,
-    "hot_score": 140000,
-    "norm_score": 5.1461,
+    "ipCategory": "体育",
+    "hot_value": 50000,
+    "hot_score": 50000,
+    "norm_score": 4.699,
     "hints": [
-     "李宛妲同款穿搭",
-     "李宛妲同款单品",
-     "李宛妲代言品牌"
+     "PEL球衣周边",
+     "PEL运动装备",
+     "PEL联名款"
     ],
     "platform": "weibo",
     "platforms": [
@@ -980,537 +943,15 @@
   ]
  },
  "platformBoards": {
-  "weibo": {
-   "code": "weibo",
-   "title": "weibo",
-   "count": 20,
-   "items": [
-    {
-     "keyword": "许飞",
-     "display_keyword": "许飞",
-     "display_original": "许飞工作室称遭恶意抹黑将报案（...",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "许飞",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo",
-      "douyin"
-     ],
-     "hints": [
-      "许飞同款穿搭",
-      "许飞同款单品",
-      "许飞代言品牌"
-     ]
-    },
-    {
-     "keyword": "沈腾 贾玲",
-     "display_keyword": "沈腾 贾玲",
-     "display_original": "沈腾抱了贾玲一下（2条热搜）",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "沈腾",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      },
-      {
-       "word": "贾玲",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "沈腾 贾玲同款穿搭",
-      "沈腾 贾玲同款单品",
-      "沈腾 贾玲代言品牌"
-     ]
-    },
-    {
-     "keyword": "情深深雨濛濛",
-     "display_keyword": "情深深雨濛濛",
-     "display_original": "情深深雨濛濛本世纪最伟大的改编",
-     "ip_status": "新value",
-     "ipCategory": "影视综艺",
-     "ip_terms": [
-      {
-       "word": "情深深雨濛濛",
-       "status": "新value",
-       "category": "影视综艺",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "情深深雨濛濛同款穿搭",
-      "情深深雨濛濛周边好物",
-      "情深深雨濛濛联名款"
-     ]
-    },
-    {
-     "keyword": "易烊千玺",
-     "display_keyword": "易烊千玺",
-     "display_original": "易烊千玺紧急撤回一句喝酒（2条...",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "易烊千玺",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "易烊千玺同款穿搭",
-      "易烊千玺同款单品",
-      "易烊千玺代言品牌"
-     ]
-    },
-    {
-     "keyword": "纯稚",
-     "display_keyword": "纯稚",
-     "display_original": "纯稚真心话",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "纯稚",
-       "status": "新value",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "纯稚同款穿搭",
-      "纯稚同款单品",
-      "纯稚代言品牌"
-     ]
-    },
-    {
-     "keyword": "青稚 纯稚",
-     "display_keyword": "青稚 纯稚",
-     "display_original": "青稚说纯纯稚稚请和好",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "青稚",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": "2026/11/20"
-      },
-      {
-       "word": "纯稚",
-       "status": "新value",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "青稚 纯稚同款穿搭",
-      "青稚 纯稚同款单品",
-      "青稚 纯稚代言品牌"
-     ]
-    },
-    {
-     "keyword": "胡先煦",
-     "display_keyword": "胡先煦",
-     "display_original": "胡先煦唯一官宣过的女友刁卓",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "胡先煦",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "胡先煦同款穿搭",
-      "胡先煦同款单品",
-      "胡先煦代言品牌"
-     ]
-    },
-    {
-     "keyword": "谢娜",
-     "display_keyword": "谢娜",
-     "display_original": "粉丝破亿只有四人谢娜第一",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "谢娜",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "谢娜同款穿搭",
-      "谢娜同款单品",
-      "谢娜代言品牌"
-     ]
-    },
-    {
-     "keyword": "青稚 白小纯",
-     "display_keyword": "青稚 白小纯",
-     "display_original": "青稚得知要和白小纯上节目的第一...",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "青稚",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": "2026/11/20"
-      },
-      {
-       "word": "白小纯",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": "2026/11/20"
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "青稚 白小纯同款穿搭",
-      "青稚 白小纯同款单品",
-      "青稚 白小纯代言品牌"
-     ]
-    },
-    {
-     "keyword": "张雪峰",
-     "display_keyword": "张雪峰",
-     "display_original": "张雪峰妈妈送别儿子说来生还做母...",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "张雪峰",
-       "status": "新value",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "张雪峰同款穿搭",
-      "张雪峰同款单品",
-      "张雪峰代言品牌"
-     ]
-    },
-    {
-     "keyword": "咸鱼飞升",
-     "display_keyword": "咸鱼飞升",
-     "display_original": "咸鱼飞升",
-     "ip_status": "新value",
-     "ipCategory": "文化",
-     "ip_terms": [
-      {
-       "word": "咸鱼飞升",
-       "status": "新value",
-       "category": "文化",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "咸鱼飞升文创周边",
-      "咸鱼飞升联名限定",
-      "咸鱼飞升打卡好物"
-     ]
-    },
-    {
-     "keyword": "白小纯",
-     "display_keyword": "白小纯",
-     "display_original": "白小纯一定要是体坛吗",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "白小纯",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": "2026/11/20"
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "白小纯同款穿搭",
-      "白小纯同款单品",
-      "白小纯代言品牌"
-     ]
-    },
-    {
-     "keyword": "田曦薇 孙千 王楚然",
-     "display_keyword": "田曦薇 孙千 王楚然",
-     "display_original": "外网夸赞田曦薇孙千王楚然颜值",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "田曦薇",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      },
-      {
-       "word": "孙千",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      },
-      {
-       "word": "王楚然",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "田曦薇 孙千 王楚然同款穿搭",
-      "田曦薇 孙千 王楚然同款单品",
-      "田曦薇 孙千 王楚然代言品牌"
-     ]
-    },
-    {
-     "keyword": "李现",
-     "display_keyword": "李现",
-     "display_original": "李现还回内娱吗",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "李现",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "李现同款穿搭",
-      "李现同款单品",
-      "李现代言品牌"
-     ]
-    },
-    {
-     "keyword": "宋威龙",
-     "display_keyword": "宋威龙",
-     "display_original": "宋威龙老实人飞吻起来没轻没重的",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "宋威龙",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "宋威龙同款穿搭",
-      "宋威龙同款单品",
-      "宋威龙代言品牌"
-     ]
-    },
-    {
-     "keyword": "刘宇宁",
-     "display_keyword": "刘宇宁",
-     "display_original": "刘宇宁这双鞋太挑人了",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "刘宇宁",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "刘宇宁同款穿搭",
-      "刘宇宁同款单品",
-      "刘宇宁代言品牌"
-     ]
-    },
-    {
-     "keyword": "喜人",
-     "display_keyword": "喜人",
-     "display_original": "喜人B团被曝团灭",
-     "ip_status": "新value",
-     "ipCategory": "影视综艺",
-     "ip_terms": [
-      {
-       "word": "喜人",
-       "status": "新value",
-       "category": "影视综艺",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "喜人同款穿搭",
-      "喜人周边好物",
-      "喜人联名款"
-     ]
-    },
-    {
-     "keyword": "曾辉",
-     "display_keyword": "曾辉",
-     "display_original": "曾辉领衔主演",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "曾辉",
-       "status": "新value",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "曾辉同款穿搭",
-      "曾辉同款单品",
-      "曾辉代言品牌"
-     ]
-    },
-    {
-     "keyword": "大鹏",
-     "display_keyword": "大鹏",
-     "display_original": "大鹏在电影之外的新创造",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "大鹏",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "大鹏同款穿搭",
-      "大鹏同款单品",
-      "大鹏代言品牌"
-     ]
-    },
-    {
-     "keyword": "李宛妲",
-     "display_keyword": "李宛妲",
-     "display_original": "李宛妲爸爸1997年获菲律宾政...",
-     "ip_status": "新value",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "李宛妲",
-       "status": "新value",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo"
-     ],
-     "hints": [
-      "李宛妲同款穿搭",
-      "李宛妲同款单品",
-      "李宛妲代言品牌"
-     ]
-    }
-   ]
-  },
   "douyin": {
    "code": "douyin",
    "title": "douyin",
-   "count": 11,
+   "count": 15,
    "items": [
-    {
-     "keyword": "许飞",
-     "display_keyword": "许飞",
-     "display_original": "许飞工作室称遭恶意抹黑将报案（...",
-     "ip_status": "匹配成功",
-     "ipCategory": "明星/人物",
-     "ip_terms": [
-      {
-       "word": "许飞",
-       "status": "匹配成功",
-       "category": "明星/人物",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "weibo",
-      "douyin"
-     ],
-     "hints": [
-      "许飞同款穿搭",
-      "许飞同款单品",
-      "许飞代言品牌"
-     ]
-    },
     {
      "keyword": "喜羊羊",
      "display_keyword": "喜羊羊",
-     "display_original": "我给喜羊羊与灰太狼做了新春视频...",
+     "display_original": "喜羊羊与灰太狼的年终回信（3条...",
      "ip_status": "匹配成功",
      "ipCategory": "卡通动漫",
      "ip_terms": [
@@ -1531,6 +972,75 @@
      ]
     },
     {
+     "keyword": "新聊斋",
+     "display_keyword": "新聊斋",
+     "display_original": "新聊斋互为软肋也是铠甲（2条热...",
+     "ip_status": "新value",
+     "ipCategory": "影视综艺",
+     "ip_terms": [
+      {
+       "word": "新聊斋",
+       "status": "新value",
+       "category": "影视综艺",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "新聊斋同款穿搭",
+      "新聊斋周边好物",
+      "新聊斋联名款"
+     ]
+    },
+    {
+     "keyword": "周雨",
+     "display_keyword": "周雨",
+     "display_original": "周雨两次摔拍出言不逊遭禁赛",
+     "ip_status": "新value",
+     "ipCategory": "体育",
+     "ip_terms": [
+      {
+       "word": "周雨",
+       "status": "新value",
+       "category": "体育",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "周雨球衣周边",
+      "周雨运动装备",
+      "周雨联名款"
+     ]
+    },
+    {
+     "keyword": "拉齐奥",
+     "display_keyword": "拉齐奥",
+     "display_original": "拉齐奥夺得意大利超级杯冠军",
+     "ip_status": "新value",
+     "ipCategory": "体育",
+     "ip_terms": [
+      {
+       "word": "拉齐奥",
+       "status": "新value",
+       "category": "体育",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "拉齐奥球衣周边",
+      "拉齐奥运动装备",
+      "拉齐奥联名款"
+     ]
+    },
+    {
      "keyword": "杨瀚森",
      "display_keyword": "杨瀚森",
      "display_original": "杨瀚森复出砍4分2篮板2助攻",
@@ -1548,6 +1058,29 @@
       "douyin"
      ],
      "hints": []
+    },
+    {
+     "keyword": "VCTCN",
+     "display_keyword": "VCTCN",
+     "display_original": "VCTCN启点赛抽签结果出炉",
+     "ip_status": "新value",
+     "ipCategory": "游戏电竞",
+     "ip_terms": [
+      {
+       "word": "VCTCN",
+       "status": "新value",
+       "category": "游戏电竞",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "VCTCN联名周边",
+      "VCTCN手办模型",
+      "VCTCN限定皮肤"
+     ]
     },
     {
      "keyword": "耐克 杜兰特",
@@ -1579,6 +1112,98 @@
      ]
     },
     {
+     "keyword": "一条小团团",
+     "display_keyword": "一条小团团",
+     "display_original": "一条小团团版葬爱家族",
+     "ip_status": "新value",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "一条小团团",
+       "status": "新value",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "一条小团团同款穿搭",
+      "一条小团团同款单品",
+      "一条小团团代言品牌"
+     ]
+    },
+    {
+     "keyword": "杨幂",
+     "display_keyword": "杨幂",
+     "display_original": "杨幂大同旅行随手拍",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "杨幂",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "杨幂同款穿搭",
+      "杨幂同款单品",
+      "杨幂代言品牌"
+     ]
+    },
+    {
+     "keyword": "火影",
+     "display_keyword": "火影",
+     "display_original": "晚安神将府队火影阵营赛夺冠",
+     "ip_status": "匹配成功",
+     "ipCategory": "卡通动漫",
+     "ip_terms": [
+      {
+       "word": "火影",
+       "status": "匹配成功",
+       "category": "卡通动漫",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "火影手办模型",
+      "火影联名周边",
+      "火影限定礼盒"
+     ]
+    },
+    {
+     "keyword": "许飞",
+     "display_keyword": "许飞",
+     "display_original": "许飞工作室称遭恶意抹黑将报案",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "许飞",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "许飞同款穿搭",
+      "许飞同款单品",
+      "许飞代言品牌"
+     ]
+    },
+    {
      "keyword": "鸣潮",
      "display_keyword": "鸣潮",
      "display_original": "鸣潮新联邦上线",
@@ -1602,72 +1227,20 @@
      ]
     },
     {
-     "keyword": "湖人 步行者",
-     "display_keyword": "湖人 步行者",
-     "display_original": "湖人险胜步行者",
-     "ip_status": "新value",
-     "ipCategory": "体育",
-     "ip_terms": [
-      {
-       "word": "湖人",
-       "status": "新value",
-       "category": "体育",
-       "addedDate": ""
-      },
-      {
-       "word": "步行者",
-       "status": "新value",
-       "category": "体育",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "douyin"
-     ],
-     "hints": [
-      "湖人 步行者球衣周边",
-      "湖人 步行者运动装备",
-      "湖人 步行者联名款"
-     ]
-    },
-    {
-     "keyword": "黄蜂 76人",
-     "display_keyword": "黄蜂 76人",
-     "display_original": "黄蜂107:96战胜76人",
-     "ip_status": "新value",
-     "ipCategory": "体育",
-     "ip_terms": [
-      {
-       "word": "黄蜂",
-       "status": "新value",
-       "category": "体育",
-       "addedDate": ""
-      },
-      {
-       "word": "76人",
-       "status": "新value",
-       "category": "体育",
-       "addedDate": ""
-      }
-     ],
-     "platforms": [
-      "douyin"
-     ],
-     "hints": [
-      "黄蜂 76人球衣周边",
-      "黄蜂 76人运动装备",
-      "黄蜂 76人联名款"
-     ]
-    },
-    {
-     "keyword": "李健",
-     "display_keyword": "李健",
-     "display_original": "再别康桥作曲者不收李健版权费",
+     "keyword": "王阳 孙千",
+     "display_keyword": "王阳 孙千",
+     "display_original": "心诉王阳孙千师徒和好",
      "ip_status": "匹配成功",
      "ipCategory": "明星/人物",
      "ip_terms": [
       {
-       "word": "李健",
+       "word": "王阳",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      },
+      {
+       "word": "孙千",
        "status": "匹配成功",
        "category": "明星/人物",
        "addedDate": ""
@@ -1677,22 +1250,45 @@
       "douyin"
      ],
      "hints": [
-      "李健同款穿搭",
-      "李健同款单品",
-      "李健代言品牌"
+      "王阳 孙千同款穿搭",
+      "王阳 孙千同款单品",
+      "王阳 孙千代言品牌"
      ]
     },
     {
-     "keyword": "王者",
-     "display_keyword": "王者",
-     "display_original": "王者S46新赛季12月29日上...",
+     "keyword": "青稚",
+     "display_keyword": "青稚",
+     "display_original": "冬至和青稚一起摇起来",
      "ip_status": "新value",
-     "ipCategory": "游戏电竞",
+     "ipCategory": "明星/人物",
      "ip_terms": [
       {
-       "word": "王者",
-       "status": "新value",
-       "category": "游戏电竞",
+       "word": "青稚",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": "2026/11/20"
+      }
+     ],
+     "platforms": [
+      "douyin"
+     ],
+     "hints": [
+      "青稚同款穿搭",
+      "青稚同款单品",
+      "青稚代言品牌"
+     ]
+    },
+    {
+     "keyword": "左奇函",
+     "display_keyword": "左奇函",
+     "display_original": "左奇函带突突cha功夫小狗",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "左奇函",
+       "status": "匹配成功",
+       "category": "明星/人物",
        "addedDate": ""
       }
      ],
@@ -1700,61 +1296,367 @@
       "douyin"
      ],
      "hints": [
-      "王者联名周边",
-      "王者手办模型",
-      "王者限定皮肤"
+      "左奇函同款穿搭",
+      "左奇函同款单品",
+      "左奇函代言品牌"
+     ]
+    }
+   ]
+  },
+  "weibo": {
+   "code": "weibo",
+   "title": "weibo",
+   "count": 15,
+   "items": [
+    {
+     "keyword": "肖战",
+     "display_keyword": "肖战",
+     "display_original": "肖战经纪人张晶与老公逛街（2条...",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "肖战",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "肖战同款穿搭",
+      "肖战同款单品",
+      "肖战代言品牌"
      ]
     },
     {
-     "keyword": "火影 自来也",
-     "display_keyword": "火影 自来也",
-     "display_original": "火影妖怪自来也全技能爆料",
+     "keyword": "谢娜",
+     "display_keyword": "谢娜",
+     "display_original": "谢娜缺席芒果跨年主持",
      "ip_status": "匹配成功",
-     "ipCategory": "卡通动漫",
+     "ipCategory": "明星/人物",
      "ip_terms": [
       {
-       "word": "火影",
+       "word": "谢娜",
        "status": "匹配成功",
-       "category": "卡通动漫",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "谢娜同款穿搭",
+      "谢娜同款单品",
+      "谢娜代言品牌"
+     ]
+    },
+    {
+     "keyword": "王楚然",
+     "display_keyword": "王楚然",
+     "display_original": "王楚然 出圈",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "王楚然",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "王楚然同款穿搭",
+      "王楚然同款单品",
+      "王楚然代言品牌"
+     ]
+    },
+    {
+     "keyword": "李乃文",
+     "display_keyword": "李乃文",
+     "display_original": "李乃文在暗示谁",
+     "ip_status": "新value",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "李乃文",
+       "status": "新value",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "李乃文同款穿搭",
+      "李乃文同款单品",
+      "李乃文代言品牌"
+     ]
+    },
+    {
+     "keyword": "李乃文 成毅",
+     "display_keyword": "李乃文 成毅",
+     "display_original": "李乃文成毅走戏两个人吵美了",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "李乃文",
+       "status": "新value",
+       "category": "明星/人物",
        "addedDate": ""
       },
       {
-       "word": "自来也",
+       "word": "成毅",
        "status": "匹配成功",
-       "category": "卡通动漫",
+       "category": "明星/人物",
        "addedDate": ""
       }
      ],
      "platforms": [
-      "douyin"
+      "weibo"
      ],
      "hints": [
-      "火影 自来也手办模型",
-      "火影 自来也联名周边",
-      "火影 自来也限定礼盒"
+      "李乃文 成毅同款穿搭",
+      "李乃文 成毅同款单品",
+      "李乃文 成毅代言品牌"
      ]
     },
     {
-     "keyword": "今天好好吃",
-     "display_keyword": "今天好好吃",
-     "display_original": "今天好好吃定档",
-     "ip_status": "新value",
-     "ipCategory": "影视综艺",
+     "keyword": "谢楠",
+     "display_keyword": "谢楠",
+     "display_original": "谢楠怎么了",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
      "ip_terms": [
       {
-       "word": "今天好好吃",
-       "status": "新value",
-       "category": "影视综艺",
+       "word": "谢楠",
+       "status": "匹配成功",
+       "category": "明星/人物",
        "addedDate": ""
       }
      ],
      "platforms": [
-      "douyin"
+      "weibo"
      ],
      "hints": [
-      "今天好好吃同款穿搭",
-      "今天好好吃周边好物",
-      "今天好好吃联名款"
+      "谢楠同款穿搭",
+      "谢楠同款单品",
+      "谢楠代言品牌"
+     ]
+    },
+    {
+     "keyword": "赵丽颖",
+     "display_keyword": "赵丽颖",
+     "display_original": "赵丽颖两个月创造两个最年轻记录",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "赵丽颖",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "赵丽颖同款穿搭",
+      "赵丽颖同款单品",
+      "赵丽颖代言品牌"
+     ]
+    },
+    {
+     "keyword": "李嘉欣",
+     "display_keyword": "李嘉欣",
+     "display_original": "李嘉欣许晋亨日本二世谷度假",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "李嘉欣",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "李嘉欣同款穿搭",
+      "李嘉欣同款单品",
+      "李嘉欣代言品牌"
+     ]
+    },
+    {
+     "keyword": "单依纯",
+     "display_keyword": "单依纯",
+     "display_original": "单依纯工作室切错单依纯账号",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "单依纯",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "单依纯同款穿搭",
+      "单依纯同款单品",
+      "单依纯代言品牌"
+     ]
+    },
+    {
+     "keyword": "卢昱晓",
+     "display_keyword": "卢昱晓",
+     "display_original": "卢昱晓现在才43公斤",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "卢昱晓",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "卢昱晓同款穿搭",
+      "卢昱晓同款单品",
+      "卢昱晓代言品牌"
+     ]
+    },
+    {
+     "keyword": "张凌赫",
+     "display_keyword": "张凌赫",
+     "display_original": "张凌赫外网断层",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "张凌赫",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "张凌赫同款穿搭",
+      "张凌赫同款单品",
+      "张凌赫代言品牌"
+     ]
+    },
+    {
+     "keyword": "王鸥",
+     "display_keyword": "王鸥",
+     "display_original": "王鸥变样了",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "王鸥",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "王鸥同款穿搭",
+      "王鸥同款单品",
+      "王鸥代言品牌"
+     ]
+    },
+    {
+     "keyword": "严浩翔",
+     "display_keyword": "严浩翔",
+     "display_original": "严浩翔从自己的大屏下出现",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "严浩翔",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "严浩翔同款穿搭",
+      "严浩翔同款单品",
+      "严浩翔代言品牌"
+     ]
+    },
+    {
+     "keyword": "孙千",
+     "display_keyword": "孙千",
+     "display_original": "孙千绝对是没少看卖包的直播",
+     "ip_status": "匹配成功",
+     "ipCategory": "明星/人物",
+     "ip_terms": [
+      {
+       "word": "孙千",
+       "status": "匹配成功",
+       "category": "明星/人物",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "孙千同款穿搭",
+      "孙千同款单品",
+      "孙千代言品牌"
+     ]
+    },
+    {
+     "keyword": "PEL",
+     "display_keyword": "PEL",
+     "display_original": "PEL 青训",
+     "ip_status": "匹配成功",
+     "ipCategory": "体育",
+     "ip_terms": [
+      {
+       "word": "PEL",
+       "status": "匹配成功",
+       "category": "体育",
+       "addedDate": ""
+      }
+     ],
+     "platforms": [
+      "weibo"
+     ],
+     "hints": [
+      "PEL球衣周边",
+      "PEL运动装备",
+      "PEL联名款"
      ]
     }
    ]
@@ -1769,7 +1671,7 @@
  "styleHotBoard": {
   "title": "风格热点",
   "subtitle": "抖音 · 小红书 服饰穿搭 · 流行元素",
-  "total": 2,
+  "total": 1,
   "items": [
    {
     "keyword": "韩系",
@@ -1778,13 +1680,11 @@
     "display_original": "展示我的韩系跨年穿搭",
     "source_originals": [
      "展示我的韩系跨年穿搭",
-     "当我把毛茸茸融入韩系穿搭",
-     "高级感韩系出片穿搭",
-     "冬日古早韩系穿搭"
+     "当我把毛茸茸融入韩系穿搭"
     ],
-    "score": 32320000,
-    "heat": 32320000,
-    "norm_score": 7.5095,
+    "score": 17978000,
+    "heat": 17978000,
+    "norm_score": 7.2547,
     "platforms": [
      "douyin"
     ],
@@ -1793,26 +1693,6 @@
     "trendCategory": "服饰穿搭",
     "ip_status": "匹配成功",
     "style_rank": 1
-   },
-   {
-    "keyword": "古早风",
-    "style_word": "古早风",
-    "display_keyword": "古早",
-    "display_original": "冬日古早韩系穿搭",
-    "source_originals": [
-     "冬日古早韩系穿搭"
-    ],
-    "score": 7731000,
-    "heat": 7731000,
-    "norm_score": 6.8882,
-    "platforms": [
-     "douyin"
-    ],
-    "platform": "douyin",
-    "hints": [],
-    "trendCategory": "服饰穿搭",
-    "ip_status": "匹配成功",
-    "style_rank": 2
    }
   ]
  }
