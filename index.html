@@ -6,7 +6,7 @@
 <title>热点看板</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, "PingFang SC", "Segoe UI", Roboto, sans-serif; background: linear-gradient(135deg, #eaf3ff 0%, #ecfbf1 100%); min-height: 100vh; color: #1f2937; line-height: 1.5; }
+  body { font-family: -apple-system, "PingFang SC", "Segoe UI", Roboto, sans-serif; background: #f4faf7; min-height: 100vh; color: #1f2937; line-height: 1.5; }
   .container { max-width: 100%; padding: 16px 20px; }
   .header { background: #97dfc5; border-radius: 12px; padding: 18px 24px; margin-bottom: 16px; box-shadow: none; border: none; }
   .title-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -55,19 +55,19 @@
   .heat-num { font-size: 12px; font-weight: 700; color: #f59e0b; }
   .cat-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; margin-right: 4px; vertical-align: middle; }
   .cal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
-  .cal-card { border-radius: 8px; padding: 10px 12px; border-left: 3px solid #10b981; background: linear-gradient(135deg, #ecfbf1 0%, #f0fdf4 100%); }
+  .cal-card { border-radius: 8px; padding: 10px 12px; border-left: 3px solid #10b981; background: #ecfbf1; }
   .cal-date-badge { display: inline-block; background: #10b981; color: #fff; padding: 2px 7px; border-radius: 5px; font-size: 11px; font-weight: 700; margin-bottom: 6px; }
   .cal-events { font-size: 13px; color: #374151; }
   .cal-event { margin: 3px 0; }
-  .cal-card.popmart { background: linear-gradient(135deg, #fef3c7 0%, #fffbeb 100%); border-left-color: #f59e0b; }
+  .cal-card.popmart { background: #fef3c7; border-left-color: #f59e0b; }
   .cal-card.popmart .cal-date-badge { background: #f59e0b; }
-  .cal-card.movie { background: linear-gradient(135deg, #ede9fe 0%, #f5f3ff 100%); border-left-color: #8b5cf6; }
+  .cal-card.movie { background: #ede9fe; border-left-color: #8b5cf6; }
   .cal-card.movie .cal-date-badge { background: #8b5cf6; }
-  .cal-card.holiday { background: linear-gradient(135deg, #fee2e2 0%, #fef2f2 100%); border-left-color: #ef4444; }
+  .cal-card.holiday { background: #fee2e2; border-left-color: #ef4444; }
   .cal-card.holiday .cal-date-badge { background: #ef4444; }
-  .cal-card.digital { background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 100%); border-left-color: #3b82f6; }
+  .cal-card.digital { background: #dbeafe; border-left-color: #3b82f6; }
   .cal-card.digital .cal-date-badge { background: #3b82f6; }
-  .cal-card.infant { background: linear-gradient(135deg, #fce7f3 0%, #fdf2f8 100%); border-left-color: #ec4899; }
+  .cal-card.infant { background: #fce7f3; border-left-color: #ec4899; }
   .cal-card.infant .cal-date-badge { background: #ec4899; }
   .loading-mask { position: fixed; inset: 0; background: rgba(255,255,255,0.88); display: flex; align-items: center; justify-content: center; z-index: 999; }
   .loading-mask.hidden { display: none; }
@@ -104,9 +104,9 @@
 
   /* 风格趋势 demo（复刻 style-trend.html，作用域限定 #sc-trend） */
 #sc-trend .wrap{max-width:1500px;margin:0 auto;padding:16px 20px 60px}
-#sc-trend .hd{background:linear-gradient(135deg,rgba(147,197,253,.85),rgba(134,239,172,.85));border-radius:12px;padding:15px 22px;margin-bottom:13px;box-shadow:0 4px 16px rgba(59,130,246,.12);border:1px solid rgba(255,255,255,.7);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-#sc-trend .hd h1{font-size:24px;font-weight:800;color:#0f172a}
-#sc-trend .hd .sub{font-size:12px;color:#475569;margin-top:2px}
+#sc-trend .hd{background:#97dfc5;border-radius:12px;padding:15px 22px;margin-bottom:13px;box-shadow:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#sc-trend .hd h1{font-size:24px;font-weight:800;color:#ffffff}
+#sc-trend .hd .sub{font-size:12px;color:#0f5132;margin-top:2px}
 #sc-trend .tabs{display:flex;gap:6px;flex-wrap:wrap}
 #sc-trend .tab{padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.9);color:#475569;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.9)}
 #sc-trend .tab.on{background:#8b5cf6;color:#fff;border-color:#8b5cf6}
@@ -167,7 +167,7 @@
 #sc-trend .cat i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
 #sc-trend .sc{display:flex;align-items:center;gap:7px;min-width:100px}
 #sc-trend .sc .bar{flex:1;height:5px;border-radius:99px;background:#eef2f8;overflow:hidden;min-width:48px}
-#sc-trend .sc .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#c4b5fd,#8b5cf6)}
+#sc-trend .sc .bar i{display:block;height:100%;border-radius:99px;background:#8b5cf6}
 #sc-trend .sc b{font-size:11.5px;font-weight:800;color:#7c3aed;width:24px;text-align:right}
 #sc-trend .chg{font-size:12px;font-weight:800;white-space:nowrap}
 #sc-trend .chg.up{color:#e11d48}
@@ -203,15 +203,15 @@
 #sc-trend .bt{font-size:12.5px;font-weight:800;color:#374151;display:flex;justify-content:space-between;align-items:center;gap:8px}
 #sc-trend .mini{font-size:9.5px;font-weight:800;color:#7c3aed;background:#f5f3ff;border-radius:4px;padding:1px 6px}
 #sc-trend .sk{margin-top:9px;display:flex;flex-direction:column;gap:6px}
-#sc-trend .sk i{display:block;height:8px;border-radius:99px;background:linear-gradient(90deg,#f1f5f9,#e8eef7,#f1f5f9)}
+#sc-trend .sk i{display:block;height:8px;border-radius:99px;background:#f1f5f9}
 #sc-trend .hint{font-size:10.5px;color:#94a3b8;margin-top:7px;line-height:1.5}
 #sc-trend .imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px}
 #sc-trend .ph{aspect-ratio:3/4;border-radius:8px;border:1px dashed #d8dee9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer}
 #sc-trend .ph span{font-size:17px;opacity:.5}
 #sc-trend .ph em{font-style:normal;font-size:9.5px;color:#94a3b8;font-weight:600}
-#sc-trend .ph.a{background:linear-gradient(135deg,#fdf2f8,#f5f3ff)}
-#sc-trend .ph.b{background:linear-gradient(135deg,#eff6ff,#ecfdf5)}
-#sc-trend .ph.c{background:linear-gradient(135deg,#fffbeb,#fef2f2)}
+#sc-trend .ph.a{background:#fdf2f8}
+#sc-trend .ph.b{background:#eff6ff}
+#sc-trend .ph.c{background:#fffbeb}
 #sc-trend .sr{display:flex;align-items:center;gap:7px;margin-top:8px;font-size:11.5px}
 #sc-trend .sr .l{width:30px;color:#64748b;font-weight:700;font-size:10.5px}
 #sc-trend .sr .bar{flex:1;height:6px;border-radius:99px;background:#eef2f8;overflow:hidden}
@@ -229,7 +229,7 @@
 #sc-trend .toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);background:#111827;color:#fff;padding:8px 15px;border-radius:9px;font-size:12.5px;opacity:0;pointer-events:none;transition:all .2s;z-index:99}
 #sc-trend .toast.on{opacity:1;transform:translate(-50%,0)}
 #sc-trend .ft{text-align:center;font-size:10.5px;color:#94a3b8;margin-top:8px}
-#sc-trend .filterbar{display:flex;align-items:flex-end;gap:9px;flex-wrap:wrap;padding:11px 12px;border:1px solid #e9edf5;border-radius:11px;background:linear-gradient(180deg,#fff,#fbfcff);margin-bottom:12px}
+#sc-trend .filterbar{display:flex;align-items:flex-end;gap:9px;flex-wrap:wrap;padding:11px 12px;border:1px solid #e9edf5;border-radius:11px;background:#ffffff;margin-bottom:12px}
 #sc-trend .filterbar .flabel{font-size:10px;font-weight:800;color:#8b97ab;letter-spacing:.35px;margin-bottom:3px;white-space:nowrap}
 #sc-trend .filterbar .spacer{flex:1;min-width:12px}
 #sc-trend .dd{position:relative;min-width:124px}
@@ -256,10 +256,10 @@
 #sc-trend .calfields input{width:100%;margin-top:3px;border:1px solid #dfe5ef;border-radius:7px;padding:6px 7px;font-family:inherit;font-size:11px;color:#334155;background:#fff}
 #sc-trend .calapply{width:100%;margin-top:9px;border:0;border-radius:7px;padding:7px;background:#7c3aed;color:#fff;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer}
 #sc-trend .calhint{font-size:9.5px;color:#9aa6b8;margin-top:7px;line-height:1.5}
-#sc-trend .chartcard{background:linear-gradient(145deg,#ffffff 0%,#fbfcff 48%,#fbf9ff 100%);border:1px solid #eef0f7}
+#sc-trend .chartcard{background:#ffffff;border:1px solid #eef0f7}
 #sc-trend .chartcard .head{border-bottom:1px solid #eef1f7;padding-bottom:10px}
 #sc-trend .chartcard .head h2{font-size:18px}
-#sc-trend .chartcard #izst-box{background:linear-gradient(180deg,rgba(248,250,255,.5),rgba(255,255,255,0));border-radius:10px;padding-top:4px}
+#sc-trend .chartcard #izst-box{background:transparent;border-radius:10px;padding-top:4px}
 #sc-trend .coef{font-size:12.5px;font-weight:900;white-space:nowrap}
 #sc-trend .coef.up{color:#e11d48}
 #sc-trend .coef.dn{color:#0f766e}
@@ -271,12 +271,12 @@
 #sc-trend .catbadge i{width:7px;height:7px;border-radius:50%;flex:0 0 7px}
 #sc-trend .scorewrap{display:flex;align-items:center;gap:6px;min-width:122px}
 #sc-trend .scorewrap .bar{flex:1;height:5px;border-radius:99px;background:#edf1f8;overflow:hidden;min-width:46px}
-#sc-trend .scorewrap .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#c4b5fd,#7c3aed)}
+#sc-trend .scorewrap .bar i{display:block;height:100%;border-radius:99px;background:#7c3aed}
 #sc-trend .scorewrap b{font-size:11.5px;font-weight:900;color:#6d28d9;width:22px;text-align:right}
 #sc-trend .scorewrap small{font-size:9.5px;color:#a1aaba;font-weight:700;width:25px}
 #sc-trend .info{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:#eef2f8;color:#8b97ab;font-size:9px;font-weight:900;cursor:help;margin-left:3px}
 #sc-trend .weekpanel{margin-top:9px;border:1px solid #e8edf5;border-radius:10px;overflow:hidden;background:#fff}
-#sc-trend .weekpanel .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:linear-gradient(90deg,#f7f5ff,#f9fbff);border-bottom:1px solid #edf0f6;font-size:12px;font-weight:800;color:#4c1d95}
+#sc-trend .weekpanel .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#f7f5ff;border-bottom:1px solid #edf0f6;font-size:12px;font-weight:800;color:#4c1d95}
 #sc-trend .weekpanel .wh em{font-style:normal;font-size:10px;color:#94a3b8;font-weight:600}
 #sc-trend .weekpanel .wt{max-height:235px;overflow:auto}
 #sc-trend .weekpanel table{font-size:11.5px}
@@ -2865,7 +2865,7 @@ function styleCardSvg(w) {
     var val = v > 0 ? '<text x="' + (x + 10) + '" y="' + (y - 4) + '" text-anchor="middle" font-size="9" fill="' + (i === st.e ? base : "#94a3b8") + '" font-weight="600">' + v.toFixed(0) + '</text>' : '';
     return '<rect x="' + x + '" y="' + y + '" width="20" height="' + bh + '" rx="3" fill="' + fill + '" opacity="' + (i === st.e ? 1 : 0.7) + '"></rect>' + label + val;
   }).join("");
-  var svg = '<svg viewBox="0 0 500 128" style="width:100%;height:132px;display:block;border-radius:10px;background:linear-gradient(115deg,#faf8ff 0%,#f2f6ff 58%,#fdf3f7 100%);border:1px solid #eee4ff">'
+  var svg = '<svg viewBox="0 0 500 128" style="width:100%;height:132px;display:block;border-radius:10px;background:#f8f7ff;border:1px solid #eee4ff">'
     + '<circle cx="462" cy="20" r="46" fill="' + base + '" opacity="0.08"></circle>'
     + '<circle cx="18" cy="112" r="34" fill="' + base + '" opacity="0.07"></circle>'
     + '<circle cx="330" cy="104" r="22" fill="' + base + '" opacity="0.06"></circle>'
