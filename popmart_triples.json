@@ -1,16 +1,16 @@
 {
   "source": "https://www.popmart.com/us",
-  "generatedAt": "2026-12-21 11:25:12",
-  "weekStart": "2026-12-15",
-  "weekEnd": "2026-12-21",
+  "generatedAt": "2026-12-28 13:34:02",
+  "weekStart": "2026-12-22",
+  "weekEnd": "2026-12-28",
   "count": 0,
   "items": [],
-  "note": "本周采集到2个主系列盲盒：Bikini Bottom Buddies Whimsical（毛绒盲盒，非手办类型，排除）和 Nyota Like a Cat（手办盲盒，符合类型）。Nyota Like a Cat 系列12月24日发售，POP MART国际站仅有英文名，中国站不可用，Bing/百度/DuckDuckGo/京东/淘宝/微博均未找到官方中文名。按\"不编\"原则（禁止字面直译英文），暂不发布未核实中文款名的三元组。",
+  "note": "本周采集到4个主系列盲盒：Disney Mickey Play Without Bounds（手办盲盒，授权系列，排除）、Bikini Bottom Buddies Whimsical（毛绒盲盒，非手办+授权IP，排除）、Nyota Like a Cat（手办盲盒，候选）、Twinkle Twinkle Shining Life（手办盲盒，候选）。两个候选系列均需按7步管线写入JoySpace关系图谱sheet14，但本次运行JoySpace MCP返回authentication_required（需重新登录JoySpace），无法读取历史全表做精确去重、也无法写入关系表与校验结果。按管线约束（完整历史去重、不编中文款名），本周不发布未落地三元组，X=0。",
   "roundAddedCount": 0,
   "appendedCount": 0,
   "correctedCount": 0,
   "relationLibraryCount": 3116,
-  "relationCountsVerified": true,
+  "relationCountsVerified": false,
   "weekEffectiveCount": 0,
   "candidateSeries": [
     {
@@ -24,8 +24,35 @@
       "releaseDate": "2026-12-24",
       "spu": "10108",
       "variants": 13,
-      "status": "excluded_no_cn_names",
-      "reason": "官方中文名未核实（系列名和13个款名均无中文名），按不编原则暂不发布"
+      "status": "pending_joyspace_unavailable",
+      "reason": "官方中文系列名已定位为「Nyota 像小猫一样系列」（POP MART HK官方FB/渠道页），13个款名中文名尚未逐款核实；且本次JoySpace认证失效无法全表去重与写入，顺延下周"
+    },
+    {
+      "title": "Twinkle Twinkle Shining Life Series Figures",
+      "ip": "Twinkle Twinkle",
+      "ipCn": "星星人",
+      "series": "Shining Life",
+      "type": "手办盲盒",
+      "price": 9.99,
+      "currency": "USD",
+      "releaseDate": "2027-01-01",
+      "spu": "10116",
+      "variants": 14,
+      "status": "pending_joyspace_unavailable",
+      "reason": "既有IP（星星人）；中文系列名线索「星星人闪闪日常系列」（官方微博发售信息），14个款名中文名未核实；且本次JoySpace认证失效无法全表去重与写入，顺延下周"
+    },
+    {
+      "title": "Disney Mickey Play Without Bounds Series Figures",
+      "ip": "Disney",
+      "series": "Mickey Play Without Bounds",
+      "type": "手办盲盒",
+      "price": 19.99,
+      "currency": "USD",
+      "releaseDate": "2027-01-01",
+      "spu": "10113",
+      "variants": 13,
+      "status": "excluded_licensed",
+      "reason": "授权系列（Disney 米奇），非泡泡玛特自有IP，按规则排除"
     },
     {
       "title": "Bikini Bottom Buddies Whimsical Plush Series 3",
