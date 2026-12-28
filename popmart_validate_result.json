@@ -11,8 +11,9 @@
   "history": {
     "source": "JoySpace page 3ceIz3nICKyHjfwnfVRd sheet14",
     "rows": 3116,
-    "verified": true,
-    "verifiedAt": "2026-12-21 11:25:12"
+    "verified": false,
+    "verifiedAt": "2026-12-21 11:25:12",
+    "note": "本次运行JoySpace MCP返回authentication_required，未能实时回读；rows沿用2026-12-21全表边界验证结果"
   },
   "historyRows": 3116,
   "addedCount": 0,
@@ -23,12 +24,13 @@
     "joyspace": {
       "relationGraph": {
         "written": false,
-        "reason": "X=0, no new triples to write"
+        "reason": "JoySpace MCP authentication_required; X=0"
       },
       "validation": {
         "written": false,
-        "reason": "X=0, no new validation to write"
+        "reason": "JoySpace MCP authentication_required; X=0"
       }
     }
-  }
+  },
+  "blocker": "JoySpace MCP authentication_required (x2 calls, ~301s each); 需重新登录JoySpace后恢复读写"
 }
