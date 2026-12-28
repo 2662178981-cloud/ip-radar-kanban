@@ -3,13 +3,13 @@
     "source": "local cache popmart_library_combined_20261127.tsv + JoySpace boundary verification",
     "validatedRows": 3086,
     "totalRelations": 3116,
-    "note": "本地缓存3086行校验，JoySpace全库3116行边界验证（row 3116=安室透|同义|波本|12.1更新，row 3117空）"
+    "note": "本地缓存3086行校验；JoySpace全库实时回读本次因认证失效不可用，totalRelations=3116沿用2026-12-21边界验证（row 0=THE MONSTERS，row 3115=安室透|同义|波本|12.1更新，row 3116空）"
   },
   "execution": {
     "tool": "validate.py",
     "version": "2026-08-24",
     "command": "validate.py popmart_library_combined_20261127.tsv --json",
-    "timestamp": "2026-12-21 11:25:12"
+    "timestamp": "2026-12-28 13:34:02"
   },
   "machine": {
     "summary": {
@@ -262,6 +262,6 @@
     "status": "pass",
     "totalRelations": 3116,
     "validatedRows": 3086,
-    "note": "全库3116条关系，本地缓存校验3086行，确定性问题0条"
+    "note": "全库3116条关系（沿用2026-12-21全表验证），本地缓存校验3086行，确定性问题0条，warning 29条"
   }
 }
