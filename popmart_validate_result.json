@@ -1,36 +1,196 @@
 {
   "summary": {
-    "total_new": 0,
-    "passed": 0,
+    "total_new": 31,
+    "passed": 30,
     "failed": 0,
-    "pass_rate": null,
+    "pass_rate": 96.8,
     "deterministic_issues": 0,
-    "semantic_issues": 0
+    "semantic_issues": 0,
+    "warn_count": 1,
+    "error_count": 0
   },
   "scope": "new_triples",
   "history": {
-    "source": "JoySpace page 3ceIz3nICKyHjfwnfVRd sheet14",
-    "rows": 3116,
-    "verified": false,
-    "verifiedAt": "2026-12-21 11:25:12",
-    "note": "本次运行JoySpace MCP返回authentication_required，未能实时回读；rows沿用2026-12-21全表边界验证结果"
+    "pageId": "3ceIz3nICKyHjfwnfVRd",
+    "worksheetId": "14",
+    "fetchedAt": "2026-12-30T17:07:07+08:00",
+    "lastRow": 3145,
+    "rows": 3145,
+    "verified": true,
+    "verifiedAt": "2026-12-30T17:07:07+08:00",
+    "note": "写前完整回读3114行精确去重（125块零错误）；写后完整回读3145行（126块，补读1块限流分片后零差异）"
   },
-  "historyRows": 3116,
-  "addedCount": 0,
+  "historyRows": 3145,
+  "addedCount": 31,
   "correctionCount": 0,
-  "skippedDuplicateCount": 0,
-  "findings": [],
+  "skippedDuplicateCount": 2,
+  "findings": [
+    {
+      "row_idx": 2,
+      "rule_id": "SER-02",
+      "severity": "warn",
+      "desc": "系列名 '星星人 闪闪日常系列' 不以 'Twinkle Twinkle' 开头",
+      "suggestion": "可能为灵活组合(中英互换，如星星人)或联名系列，需人工复核",
+      "llm_review_type": "naming_check",
+      "rowIndex": 3115,
+      "decision": "accepted_exception",
+      "reason": "星星人为Twinkle Twinkle官方中文名，官方系列名以中文IP名开头（星星人 xxx系列），属中英互换灵活组合，非命名错误；与历史12条同口径一致",
+      "basis": "POP MART官方系列命名（星星人 好好生活系列/农场系列等）；历史同口径已在库内通过既定语义复核"
+    }
+  ],
+  "by_rule": {
+    "SER-02": 1
+  },
+  "llm_review": {
+    "naming_check": 1
+  },
+  "pending": [],
   "publication": {
     "joyspace": {
       "relationGraph": {
-        "written": false,
-        "reason": "JoySpace MCP authentication_required; X=0"
+        "pageId": "3ceIz3nICKyHjfwnfVRd",
+        "worksheetId": "14",
+        "written": true,
+        "addedRows": [
+          3115,
+          3116,
+          3117,
+          3118,
+          3119,
+          3120,
+          3121,
+          3122,
+          3123,
+          3124,
+          3125,
+          3126,
+          3127,
+          3128,
+          3129,
+          3130,
+          3131,
+          3132,
+          3133,
+          3134,
+          3135,
+          3136,
+          3137,
+          3138,
+          3139,
+          3140,
+          3141,
+          3142,
+          3143,
+          3144,
+          3145
+        ],
+        "addedRowsVerified": true,
+        "correctedRows": [],
+        "readbackRows": 31,
+        "readbackCells": 155,
+        "mismatches": 0,
+        "verifiedAt": "2026-12-30 16:56:46",
+        "dateFormat": "12.30更新",
+        "note": "分4块写入（50+50+50+5格），逐格回读零差异"
       },
       "validation": {
-        "written": false,
-        "reason": "JoySpace MCP authentication_required; X=0"
+        "pageId": "3ceIz3nICKyHjfwnfVRd",
+        "worksheetId": "18",
+        "worksheetName": "校验结果",
+        "created": true,
+        "written": true,
+        "addedRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "headerRow": 0,
+        "readbackRows": 32,
+        "readbackCells": 256,
+        "mismatches": 0,
+        "verifiedAt": "2026-12-30 16:58:06",
+        "note": "原sheet10在文档中已不存在（当前工作表：说明/关系图谱/Sheet7/错字-产品提供），新建「校验结果」表（sheetId 18）写入表头+31条判定并回读零差异"
       }
     }
   },
-  "blocker": "JoySpace MCP authentication_required (x2 calls, ~301s each); 需重新登录JoySpace后恢复读写"
+  "semanticReview": {
+    "reviewedRows": 31,
+    "scope": "本轮31条新增逐条语义复核（官方全款图OCR逐款中文名 + 官方US/HK新品页英文名一一对应；括号全角；系列款名主体逐字等于IP系列客体；全库历史3114条精确去重）；1条SER-02命名提示按历史既定口径接受",
+    "confirmedErrorRows": 0,
+    "attentionRows": 0,
+    "acceptedExceptionRows": 1
+  },
+  "libraryQuality": {
+    "verified": true,
+    "scope": "all_library",
+    "scannedRows": 3145,
+    "confirmedErrorRows": 1,
+    "attentionRows": 0,
+    "errorRate": 0.03,
+    "errorRateBasis": "机器和语义复核后确认的问题关系行数 / 全库有效关系行数 × 100%",
+    "checkedAt": "2026-12-30T09:08:18.094158+00:00",
+    "inputFingerprint": "617668b101d50bee4257554982ccbcc0d6d4c40c25493a52ba7055ae9d7f2d63",
+    "machineResult": {
+      "completed": true,
+      "scannedRows": 3145,
+      "confirmedErrorRows": 1
+    },
+    "semanticResult": {
+      "completed": true,
+      "reviewedRows": 52,
+      "confirmedErrorRows": 1,
+      "attentionRows": 0
+    },
+    "findings": [
+      {
+        "row_idx": 3112,
+        "rule_id": "GEN-06",
+        "severity": "error",
+        "desc": "与第 1641 行完全重复",
+        "suggestion": "删除重复行",
+        "sheetRow": 3111,
+        "subject": "名侦探柯南",
+        "relation": "同义",
+        "object": "Detective Conan",
+        "decision": "confirmed_error",
+        "reason": "与历史行（关系图谱第1641行，rowIndex 1640，8.14更新）完全重复；系12.1批次人工补录同义行时重复写入，属历史遗留确定性问题。本轮不修改/删除历史原行，保持写后全表与回读一致，待人工清理重复行",
+        "basis": "validate.py GEN-06：关系图谱第3112行与第1641行完全重复（同一三元组 名侦探柯南|同义|Detective Conan）"
+      }
+    ]
+  },
+  "roundAddedCount": 31,
+  "appendedCount": 31,
+  "correctedCount": 0,
+  "relationLibraryCount": 3145,
+  "relationCountsVerified": true,
+  "relationCountsVerifiedAt": "2026-12-30T17:07:07+08:00",
+  "weekEffectiveCount": 31
 }
